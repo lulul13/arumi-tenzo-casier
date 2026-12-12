@@ -145,7 +145,8 @@
             tags: (Array.isArray(c.tags) ? c.tags : String(c.tags || '').split(',')).map(function (t) { return ligne(t, 40).replace(/^#/, '').toLowerCase(); }).filter(function (t, k, a) { return t && a.indexOf(t) === k; }),
             contenu: String(c.contenu || ''), cree: ex ? ex.cree || now : now, modifie: now
           };
-          if (['transmis', 'examen', 'valide', 'a-revoir'].indexOf(c.suivi) !== -1) {
+          if (c.suivi === 'rien') e.suivi = 'rien';
+          else if (['transmis', 'examen', 'valide', 'a-revoir'].indexOf(c.suivi) !== -1) {
             e.suivi = c.suivi; e.suiviPar = ligne(c.suiviPar, 80);
             e.suiviDate = /^\d{4}-\d{2}-\d{2}$/.test(c.suiviDate || '') ? c.suiviDate : now.slice(0, 10);
           }
@@ -1256,7 +1257,9 @@ body { background: #eceef2; }
 .vue-liste .tableau-tete { margin-top: 2px; }
 .vue-liste .heros p { margin-top: 0; }
 .vue-liste .heros p + p { margin-top: 8px; }
-.tableau .heros .projet-en-cours { display: inline-block; margin-top: 12px; padding: 4px 12px; border: 2px dashed #8a5cf6; border-radius: 10px; color: #4b3a8f; }
+.tableau .heros-texte > p:first-child { font-size: 1.3rem; line-height: 1.5; color: #2b3040; }
+.tableau .heros .stats { margin-top: 26px; }
+.tableau .heros .projet-en-cours { display: inline-block; margin-top: 18px; padding: 4px 12px; border: 2px dashed #8a5cf6; border-radius: 10px; color: #4b3a8f; }
 .tableau .heros .projet-en-cours b { color: #8a5cf6; }
 
 /* Document, éditeur, coffre : feuilles posées sur le tableau */
@@ -2162,7 +2165,6 @@ body:has(.modal-fond) #scene, body:has(.modal-fond) #scene * { animation-play-st
     h += '<section class="heros">' +
       
       '<div class="heros-texte"><p>Rapports de recherche, lectures et remarques d\'Arumi Tenzo, initié de la section scientifique.</p>' +
-      '<p>Ce casier garde la trace de mes recherches pour les autres membres de la Scientifique : les cours suivis, les livres étudiés, le matériel recensé et les pistes encore ouvertes.</p>' +
       '<p class="projet-en-cours"><b>Projet en cours</b> : le tissu d\'expérimentation, première étape vers la greffe de membre.</p></div>' +
       '<div class="stats">' + rubs.map(function (r) {
         return '<button type="button" class="stat" data-rubrique="' + esc(r.id) + '" style="--c:' + couleur(r.id) + '"><span class="pastille-ic">' + iconeRub(r.id) + '</span>' +
@@ -2193,7 +2195,7 @@ body:has(.modal-fond) #scene, body:has(.modal-fond) #scene * { animation-play-st
     h += '<div class="filtres"' + (etat.filtres ? '' : ' hidden') + '>' +
       choix('f-type', 'Type', etat.type, types, 'Tous') +
       choix('f-auteur', 'Auteur', etat.auteur, auteurs, 'Tous') +
-      '<label class="champ">Suivi<select id="f-suivi">' + opt('', 'Tous', etat.suivi) + SUIVIS.map(function (x) { return opt(x.id, x.label, etat.suivi); }).join('') + opt('aucun', 'Sans suivi', etat.suivi) + '</select></label>' +
+      '<label class="champ">Suivi<select id="f-suivi">' + opt('', 'Tous', etat.suivi) + SUIVIS.map(function (x) { return opt(x.id, x.label, etat.suivi); }).join('') + opt('aucun', 'Sans suivi', etat.suivi) + opt('rien', 'Rien', etat.suivi) + '</select></label>' +
       '<label class="champ">Du<input type="date" id="f-du" value="' + esc(etat.du) + '"></label>' +
       '<label class="champ">Au<input type="date" id="f-au" value="' + esc(etat.au) + '"></label>' +
       '<label class="champ">Ordre<select id="f-tri">' + opt('recent', 'Plus récent', etat.tri) + opt('ancien', 'Plus ancien', etat.tri) + opt('titre', 'Titre A → Z', etat.tri) + '</select></label>' +
@@ -2334,7 +2336,7 @@ body:has(.modal-fond) #scene, body:has(.modal-fond) #scene * { animation-play-st
       (e.statut ? '<span class="statut">' + esc(e.statut) + '</span>' : '') +
       '<h1>' + esc(e.titre) + '</h1>' +
       '<div class="meta"><span>' + esc(dateLongue(e.date)) + '</span>' + (e.auteur ? '<span>par ' + esc(e.auteur) + '</span>' : '') + '<span class="ref-ecran">Réf. ' + esc(reference(e)) + '</span></div>' +
-      '<div class="suivi-ligne">' + (badgeSuivi(e, 'suivi-badge') || (MDP ? '<span class="suivi-badge s-aucun">' + icone('suivi') + 'Pas encore transmis</span>' : '')) +
+      '<div class="suivi-ligne">' + (badgeSuivi(e, 'suivi-badge') || (MDP && e.suivi !== 'rien' ? '<span class="suivi-badge s-aucun">' + icone('suivi') + 'Pas encore transmis</span>' : '')) +
       (MDP ? '<button type="button" class="btn btn-discret btn-suivi" id="changer-suivi">Changer le suivi</button>' : '') + '</div>' +
       (e.tags.length ? '<div class="tags">' + e.tags.map(function (t) { return '<button type="button" class="tag" data-tag="' + esc(t) + '" title="Voir les documents avec ce tag">' + esc(t) + '</button>'; }).join('') + '</div>' : '') +
       '</header><div class="article-corps">' +
@@ -2391,21 +2393,21 @@ body:has(.modal-fond) #scene, body:has(.modal-fond) #scene * { animation-play-st
   function champsSuivi(v, pre) {
     var pars = valeurs('suiviPar', DATA.entrees);
     return '<div class="champ large bloc-suivi"><span>Suivi <span class="aide">où en est ce document chez tes supérieurs</span></span><div class="ligne-suivi">' +
-      '<select id="' + pre + 'suivi" aria-label="Suivi">' + opt('', '— Pas encore transmis —', v.suivi) + SUIVIS.map(function (x) { return opt(x.id, x.label, v.suivi); }).join('') + '</select>' +
+      '<select id="' + pre + 'suivi" aria-label="Suivi">' + opt('', '— Pas encore transmis —', v.suivi) + SUIVIS.map(function (x) { return opt(x.id, x.label, v.suivi); }).join('') + opt('rien', 'Rien (pas de transmission)', v.suivi) + '</select>' +
       '<input id="' + pre + 'suiviPar" list="' + pre + 'l-pars" maxlength="80" placeholder="Supérieur (ex. Hokage)" aria-label="Supérieur" value="' + esc(v.suiviPar) + '">' +
       '<input type="date" id="' + pre + 'suiviDate" aria-label="Date du suivi" value="' + esc(v.suiviDate) + '">' +
       '<datalist id="' + pre + 'l-pars">' + pars.map(function (t) { return '<option value="' + esc(t) + '">'; }).join('') + '</datalist></div></div>';
   }
   function majChampsSuivi(pre) {
     var s = $('#' + pre + 'suivi'); if (!s) return;
-    var actif = !!s.value;
+    var actif = !!s.value && s.value !== 'rien';
     $('#' + pre + 'suiviPar').disabled = !actif; $('#' + pre + 'suiviDate').disabled = !actif;
     $('#' + pre + 'suiviPar').placeholder = s.value === 'transmis' ? 'Transmis à… (ex. Hokage)' : 'Par… (ex. Hokage)';
     if (actif && !$('#' + pre + 'suiviDate').value) $('#' + pre + 'suiviDate').value = aujourdhui(0);
   }
   function brancherChampsSuivi(pre) {
     var s = $('#' + pre + 'suivi'); if (!s) return;
-    s.addEventListener('change', function () { if (s.value) $('#' + pre + 'suiviDate').value = aujourdhui(0); majChampsSuivi(pre); });
+    s.addEventListener('change', function () { if (s.value && s.value !== 'rien') $('#' + pre + 'suiviDate').value = aujourdhui(0); else if (s.value === 'rien') { $('#' + pre + 'suiviPar').value = ''; $('#' + pre + 'suiviDate').value = ''; } majChampsSuivi(pre); });
     majChampsSuivi(pre);
   }
   function changerSuivi(e) {
