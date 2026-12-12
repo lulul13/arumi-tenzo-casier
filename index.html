@@ -69,7 +69,7 @@
   }
   function echec(r, quoi) {
     if (r.status === 401) return erreur('La clé GitHub n\'est plus valable (expirée ou supprimée). Il faut en créer une nouvelle (voir le guide).', 401);
-    if (r.status === 403) return erreur('La clé GitHub n\'a pas le droit d\'écrire dans ce dépôt, ou GitHub limite les envois pour le moment.', 401);
+    if (r.status === 403) return erreur('La clé GitHub n\'a pas le droit d\'écrire dans ce dépôt (il faut « Contents : Read and write » sur arumi-tenzo-casier), ou GitHub limite les envois pour le moment.', 403);
     if (r.status === 404) return erreur('Dépôt « ' + depot() + ' » introuvable avec cette clé.', 401);
     return erreur('GitHub a refusé ' + quoi + ' (' + r.status + ').', r.status);
   }
@@ -1785,7 +1785,7 @@ body:has(.modal-fond) #scene, body:has(.modal-fond) #scene * { animation-play-st
     var t = document.createElement('div');
     t.className = 'toast'; t.setAttribute('role', 'status'); t.textContent = msg;
     document.body.appendChild(t);
-    setTimeout(function () { t.remove(); }, 2600);
+    setTimeout(function () { t.remove(); }, Math.max(2600, String(msg).length * 70));
   }
   function rendreMD(md) {
     var html = window.marked ? window.marked.parse(md || '', { gfm: true, breaks: true }) : esc(md).replace(/\n/g, '<br>');
@@ -2091,7 +2091,7 @@ body:has(.modal-fond) #scene, body:has(.modal-fond) #scene * { animation-play-st
 
   // Erreur d'autorisation pendant une action : on redemande le sceau
   function gererErreur(e) {
-    if (e && e.status === 401) {
+    if (e && e.status === 401 && /^Mot de passe (incorrect|manquant)/.test(e.message || '')) {
       MDP = null; stocker('sessionStorage', CLE_MDP, null); stocker('localStorage', CLE_MDP, null); majArchiviste();
       toast('Le mot de passe a changé. Reconnecte-toi.');
       demanderSceau();
