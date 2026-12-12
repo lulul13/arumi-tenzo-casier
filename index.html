@@ -139,7 +139,7 @@
           var i = c.id ? d.entrees.findIndex(function (e) { return e.id === c.id; }) : -1;
           var ex = i >= 0 ? d.entrees[i] : null, now = new Date().toISOString();
           var e = {
-            id: ex ? ex.id : '', rubrique: slug(c.rubrique || 'rapports'), titre: ligne(c.titre, 200) || 'Sans titre',
+            id: ex ? ex.id : '', rubrique: slug(c.rubrique || 'recherches'), titre: ligne(c.titre, 200) || 'Sans titre',
             date: /^\d{4}-\d{2}-\d{2}$/.test(c.date || '') ? c.date : now.slice(0, 10),
             auteur: ligne(c.auteur, 80), type: ligne(c.type, 60), statut: ligne(c.statut, 60),
             tags: (Array.isArray(c.tags) ? c.tags : String(c.tags || '').split(',')).map(function (t) { return ligne(t, 40).replace(/^#/, '').toLowerCase(); }).filter(function (t, k, a) { return t && a.indexOf(t) === k; }),
@@ -218,7 +218,7 @@
 
 </script>
   <meta charset="utf-8">
-  <meta property="og:site_name" content="Casier d'Arumi Tenzo"><meta property="og:title" content="Casier d'Arumi Tenzo · Section scientifique"><meta property="og:description" content="Rapports, découvertes et remarques de la section scientifique du village caché de la Feuille."><meta property="og:type" content="website"><meta name="theme-color" content="#2e8b57">
+  <meta property="og:site_name" content="Casier d'Arumi Tenzo"><meta property="og:title" content="Casier d'Arumi Tenzo · Section scientifique"><meta property="og:description" content="Rapports de recherche, lectures et remarques de la section scientifique du village caché de la Feuille."><meta property="og:type" content="website"><meta name="theme-color" content="#2e8b57">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#eef0f4">
@@ -2131,7 +2131,7 @@ body:has(.modal-fond) #scene, body:has(.modal-fond) #scene * { animation-play-st
   }
   function rubriquesVisibles() {
     return DATA.rubriques.filter(function (r) {
-      return ['rapports', 'decouvertes', 'remarques'].indexOf(r.id) !== -1 || DATA.entrees.some(function (e) { return e.rubrique === r.id; });
+      return ['recherches', 'lectures', 'remarques'].indexOf(r.id) !== -1 || DATA.entrees.some(function (e) { return e.rubrique === r.id; });
     });
   }
   function compte(id) { return DATA.entrees.filter(function (e) { return e.rubrique === id; }).length; }
@@ -2149,7 +2149,7 @@ body:has(.modal-fond) #scene, body:has(.modal-fond) #scene * { animation-play-st
 
     h += '<section class="heros">' +
       
-      '<div class="heros-texte"><p>Rapports, découvertes et remarques de la section scientifique du village caché de la Feuille.</p></div>' +
+      '<div class="heros-texte"><p>Rapports de recherche, lectures et remarques de la section scientifique du village caché de la Feuille.</p></div>' +
       '<div class="stats">' + rubs.map(function (r) {
         return '<button type="button" class="stat" data-rubrique="' + esc(r.id) + '" style="--c:' + couleur(r.id) + '"><span class="pastille-ic">' + iconeRub(r.id) + '</span>' +
           '<span><b>' + compte(r.id) + '</b><small>' + esc(r.label) + '</small></span></button>';
@@ -2488,9 +2488,9 @@ body:has(.modal-fond) #scene, body:has(.modal-fond) #scene * { animation-play-st
   //  Vue : éditeur
   // ================================================================
   var MODELES = {
-    'Journalier': { rubrique: 'rapports', type: 'Journalier', contenu: '## Activités du jour\n\n- …\n\n## Observations\n\n…\n\n## À faire ensuite\n\n- [ ] …\n' },
-    'Hebdomadaire': { rubrique: 'rapports', type: 'Hebdomadaire', contenu: '## Résumé de la semaine\n\n…\n\n## Travaux menés\n\n| Jour | Activité | Résultat |\n|------|----------|----------|\n| Lundi |  |  |\n| Mercredi |  |  |\n| Vendredi |  |  |\n\n## Points importants\n\n1. …\n\n## Objectifs de la semaine prochaine\n\n- [ ] …\n' },
-    'Découverte': { rubrique: 'decouvertes', type: '', contenu: '## Où et comment\n\n…\n\n## Description\n\n…\n\n## Propriétés / effets\n\n- …\n\n## Prochaines étapes\n\n- [ ] …\n' },
+    'Rapport de recherche': { rubrique: 'recherches', type: 'Recherche', contenu: '## Objet de l\'étude\n\n…\n\n## Contexte\n\n…\n\n## Ce que j\'ai appris\n\n- …\n\n## Mes déductions\n\n- …\n\n## Questions restées ouvertes\n\n- …\n\n## Suite de l\'étude\n\n…\n' },
+    'Cours': { rubrique: 'recherches', type: 'Cours', contenu: '## Objet de l\'étude\n\n…\n\n## Contexte\n\n…\n\n## Ce que m\'a appris le sensei\n\n- …\n\n## Mes déductions\n\n- …\n\n## Questions restées ouvertes\n\n- …\n\n## Suite de l\'étude\n\n…\n' },
+    'Lecture': { rubrique: 'lectures', type: 'Lecture', contenu: '## Le livre\n\n…\n\n## Ce que dit le livre\n\n- …\n\n## Mes observations\n\n…\n\n## Mes déductions\n\n…\n' },
     'Remarque': { rubrique: 'remarques', type: '', contenu: '' },
   };
 
@@ -2502,7 +2502,7 @@ body:has(.modal-fond) #scene, body:has(.modal-fond) #scene * { animation-play-st
       rubrique: e.rubrique, titre: e.titre, date: e.date, auteur: e.auteur, type: e.type, statut: e.statut, tags: e.tags.join(', '), contenu: e.contenu,
       suivi: e.suivi || '', suiviPar: e.suiviPar || '', suiviDate: e.suiviDate || '',
     } : {
-      rubrique: rubriqueParDefaut || (etat.rubrique !== 'tout' ? etat.rubrique : 'rapports'), titre: '', date: aujourdhui(0), auteur: auteurMemo, type: '', statut: '', tags: '', contenu: '',
+      rubrique: rubriqueParDefaut || (etat.rubrique !== 'tout' ? etat.rubrique : 'recherches'), titre: '', date: aujourdhui(0), auteur: auteurMemo, type: '', statut: '', tags: '', contenu: '',
       suivi: '', suiviPar: '', suiviDate: '',
     };
     var brouillon = null;
@@ -2511,7 +2511,7 @@ body:has(.modal-fond) #scene, body:has(.modal-fond) #scene * { animation-play-st
 
     var rubs = DATA.rubriques;
     var types = valeurs('type', DATA.entrees), statuts = valeurs('statut', DATA.entrees), tous = valeurs('tags', DATA.entrees);
-    ['Journalier', 'Hebdomadaire'].forEach(function (t) { if (types.indexOf(t) === -1) types.push(t); });
+    ['Cours', 'Lecture', 'Recherche', 'Matériel', 'Entretien'].forEach(function (t) { if (types.indexOf(t) === -1) types.push(t); });
     ['En cours d\'étude', 'Terminé', 'Confidentiel', 'Urgent'].forEach(function (t) { if (statuts.indexOf(t) === -1) statuts.push(t); });
 
     var h = '<div class="vue editeur"><div class="lecture-haut"><a class="btn" href="' + (e ? '#/e/' + encodeURIComponent(e.id) : '#/') + '">' + icone('retour') + ' Annuler</a></div>' +
@@ -2525,7 +2525,7 @@ body:has(.modal-fond) #scene, body:has(.modal-fond) #scene * { animation-play-st
       '<label class="champ champ-titre large"><span class="sr">Titre</span><input id="e-titre" required maxlength="200" placeholder="Titre du document" value="' + esc(v.titre) + '"></label>' +
       '<label class="champ">Date<input type="date" id="e-date" required value="' + esc(v.date) + '"></label>' +
       '<label class="champ">Auteur<input id="e-auteur" maxlength="80" placeholder="Arumi Tenzo" value="' + esc(v.auteur) + '"></label>' +
-      '<label class="champ">Type <span class="aide">facultatif</span><input id="e-type" list="l-types" maxlength="60" placeholder="ex. Journalier" value="' + esc(v.type) + '"></label>' +
+      '<label class="champ">Type <span class="aide">facultatif</span><input id="e-type" list="l-types" maxlength="60" placeholder="ex. Cours" value="' + esc(v.type) + '"></label>' +
       '<label class="champ">Tampon <span class="aide">facultatif</span><input id="e-statut" list="l-statuts" maxlength="60" placeholder="ex. Confidentiel" value="' + esc(v.statut) + '"></label>' +
       '<datalist id="l-types">' + types.map(function (t) { return '<option value="' + esc(t) + '">'; }).join('') + '</datalist>' +
       '<datalist id="l-statuts">' + statuts.map(function (t) { return '<option value="' + esc(t) + '">'; }).join('') + '</datalist>' +
@@ -2602,8 +2602,6 @@ body:has(.modal-fond) #scene, body:has(.modal-fond) #scene * { animation-play-st
         if (m.type && !$('#e-type').value) $('#e-type').value = m.type;
         if (!ta.value.trim()) ta.value = m.contenu;
         else toast('Le texte n\'est pas vide : seul le type a été rempli.');
-        if (!$('#e-titre').value && b.dataset.modele === 'Journalier') $('#e-titre').value = 'Rapport du ' + dateLongue($('#e-date').value);
-        if (!$('#e-titre').value && b.dataset.modele === 'Hebdomadaire') $('#e-titre').value = 'Rapport de la semaine du ' + dateLongue($('#e-date').value);
         majApercu(); taille(); sauverBrouillon();
       });
     });
