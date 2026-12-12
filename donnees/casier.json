@@ -226,7 +226,7 @@
   {
    "id": "lectures/2026-11-25-lecture-traite-des-os-et-des-muscles",
    "rubrique": "lectures",
-   "titre": "Lecture : Traité des os et des muscles",
+   "titre": "Lecture : Les os et les muscles",
    "date": "2026-11-25",
    "auteur": "Arumi Tenzo",
    "type": "Lecture",
@@ -237,9 +237,9 @@
     "os",
     "muscles"
    ],
-   "contenu": "## Le livre\n\n*Traité des os et des muscles du corps humain*, ouvrage de la bibliothèque de la section, écrit par un ancien ninja médecin du village. Il contient surtout des planches dessinées.\n\n## Ce que dit le livre\n\n- Le corps adulte compte un peu plus de deux cents os. Ils forment la charpente du corps et protègent les organes.\n- Les os se rejoignent aux articulations. Certaines bougent beaucoup, comme l'épaule ou le genou, d'autres presque pas, comme celles du crâne.\n- Les muscles sont accrochés aux os par des tendons. Un muscle ne fait que tirer : pour plier puis tendre un membre, il en faut deux qui travaillent l'un contre l'autre.\n\n![Planche : le squelette et les muscles du corps humain](https://raw.githubusercontent.com/lulul13/arumi-tenzo-casier/main/images/2026-11-19-os-et-muscles.jpg)\n\n## Mes observations\n\nSur les planches, les zones où les os sont peu couverts (genoux, chevilles, poignets, nuque) sont aussi celles que l'auteur dit les plus souvent blessées.\n\n## Mes déductions\n\nChaque mouvement dépend à la fois d'un os, d'une articulation et d'au moins deux muscles. Un membre n'est donc pas une seule pièce mais un ensemble de parties qui doivent toutes fonctionner ensemble.\n",
+   "contenu": "## Le livre\n\n*Traite des os et des muscles du corps humain*, ouvrage de la bibliothèque de la section, écrit par un ancien ninja médecin du village. Il contient surtout des planches dessinées.\n\n## Ce que dit le livre\n\n- Le corps adulte compte un peu plus de deux cents os. Ils forment la charpente du corps et protègent les organes.\n- Les os se rejoignent aux articulations. Certaines bougent beaucoup, comme l'épaule ou le genou, d'autres presque pas, comme celles du crâne.\n- Les muscles sont accrochés aux os par des tendons. Un muscle ne fait que tirer : pour plier puis tendre un membre, il en faut deux qui travaillent l'un contre l'autre.\n\n![Planche : le squelette et les muscles du corps humain](https://raw.githubusercontent.com/lulul13/arumi-tenzo-casier/main/images/2026-11-19-os-et-muscles.jpg)\n\n## Mes observations\n\nSur les planches, les zones où les os sont peu couverts (genoux, chevilles, poignets, nuque) sont aussi celles que l'auteur dit les plus souvent blessées.\n\n## Mes déductions\n\nChaque mouvement dépend à la fois d'un os, d'une articulation et d'au moins deux muscles. Un membre n'est donc pas une seule pièce mais un ensemble de parties qui doivent toutes fonctionner ensemble.\n",
    "cree": "2026-11-25T18:00:00.000Z",
-   "modifie": "2026-12-12T16:23:36.250Z",
+   "modifie": "2026-12-12T16:37:14.434Z",
    "suivi": "rien"
   },
   {
@@ -264,5 +264,5 @@
   }
  ],
  "corbeille": [],
- "maj": "2026-12-12T16:23:43.093Z"
+ "maj": "2026-12-12T16:37:14.434Z"
 }
