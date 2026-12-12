@@ -218,7 +218,7 @@
 
 </script>
   <meta charset="utf-8">
-  <meta property="og:site_name" content="Casier d'Arumi Tenzo"><meta property="og:title" content="Casier d'Arumi Tenzo · Section scientifique"><meta property="og:description" content="Rapports de recherche, lectures et remarques de la section scientifique du village caché de la Feuille."><meta property="og:type" content="website"><meta name="theme-color" content="#2e8b57">
+  <meta property="og:site_name" content="Casier d'Arumi Tenzo"><meta property="og:title" content="Casier d'Arumi Tenzo · Section scientifique"><meta property="og:description" content="Rapports de recherche, lectures et remarques d'Arumi Tenzo."><meta property="og:type" content="website"><meta name="theme-color" content="#2e8b57">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#eef0f4">
@@ -1161,10 +1161,11 @@ body { background: #eceef2; }
   background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, .7), transparent 40%), var(--c);
   box-shadow: 0 3px 4px rgba(0, 0, 0, .35), inset 0 -2px 3px rgba(0, 0, 0, .3);
 }
-.tableau .fiche[style*="r-rapports"], .tableau .fiche[style*="r-lectures"] { background: #fffef9 repeating-linear-gradient(180deg, transparent 0 27px, rgba(70, 120, 200, .16) 27px 28px); background-position: 0 14px; }
+.tableau .fiche[style*="r-rapports"] { background: #fffef9 repeating-linear-gradient(180deg, transparent 0 27px, rgba(70, 120, 200, .16) 27px 28px); background-position: 0 14px; }
 .tableau .fiche[style*="r-decouvertes"] { background: linear-gradient(180deg, #d9ecff, #c7e2ff); }
 .tableau .fiche[style*="r-remarques"] { background: linear-gradient(180deg, #ddf5d0, #c9edb9); }
 .tableau .fiche[style*="r-autre"], .tableau .fiche[style*="r-recherches"] { background: linear-gradient(180deg, #f1e3ff, #e6d2ff); }
+.tableau .fiche[style*="r-lectures"] { background: linear-gradient(180deg, #ffeedd, #ffdfc2); }
 .tableau .fiche-haut .pastille-ic { background: rgba(255, 255, 255, .7); }
 .tableau .fiche-haut .rub { font-family: var(--marqueur); font-weight: 400; font-size: .85rem; letter-spacing: .04em; }
 .tableau .fiche-haut .date { font-family: var(--main); font-size: .95rem; color: #5a6070; }
@@ -2157,7 +2158,7 @@ body:has(.modal-fond) #scene, body:has(.modal-fond) #scene * { animation-play-st
 
     h += '<section class="heros">' +
       
-      '<div class="heros-texte"><p>Rapports de recherche, lectures et remarques de la section scientifique du village caché de la Feuille.</p></div>' +
+      '<div class="heros-texte"><p>Rapports de recherche, lectures et remarques d\'Arumi Tenzo.</p></div>' +
       '<div class="stats">' + rubs.map(function (r) {
         return '<button type="button" class="stat" data-rubrique="' + esc(r.id) + '" style="--c:' + couleur(r.id) + '"><span class="pastille-ic">' + iconeRub(r.id) + '</span>' +
           '<span><b>' + compte(r.id) + '</b><small>' + esc(r.label) + '</small></span></button>';
