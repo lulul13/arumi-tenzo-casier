@@ -1255,6 +1255,9 @@ body { background: #eceef2; }
 .tableau-page .chargement { color: var(--feutre-noir); font-family: var(--main); }
 .vue-liste .tableau-tete { margin-top: 2px; }
 .vue-liste .heros p { margin-top: 0; }
+.vue-liste .heros p + p { margin-top: 8px; }
+.tableau .heros .projet-en-cours { display: inline-block; margin-top: 12px; padding: 4px 12px; border: 2px dashed #8a5cf6; border-radius: 10px; color: #4b3a8f; }
+.tableau .heros .projet-en-cours b { color: #8a5cf6; }
 
 /* Document, éditeur, coffre : feuilles posées sur le tableau */
 .tableau-page .vue > .article, .tableau-page .editeur .article {
@@ -2158,7 +2161,9 @@ body:has(.modal-fond) #scene, body:has(.modal-fond) #scene * { animation-play-st
 
     h += '<section class="heros">' +
       
-      '<div class="heros-texte"><p>Rapports de recherche, lectures et remarques d\'Arumi Tenzo.</p></div>' +
+      '<div class="heros-texte"><p>Rapports de recherche, lectures et remarques d\'Arumi Tenzo, initié de la section scientifique.</p>' +
+      '<p>Ce casier garde la trace de mes recherches pour les autres membres de la Scientifique : les cours suivis, les livres étudiés, le matériel recensé et les pistes encore ouvertes.</p>' +
+      '<p class="projet-en-cours"><b>Projet en cours</b> : le tissu d\'expérimentation, première étape vers la greffe de membre.</p></div>' +
       '<div class="stats">' + rubs.map(function (r) {
         return '<button type="button" class="stat" data-rubrique="' + esc(r.id) + '" style="--c:' + couleur(r.id) + '"><span class="pastille-ic">' + iconeRub(r.id) + '</span>' +
           '<span><b>' + compte(r.id) + '</b><small>' + esc(r.label) + '</small></span></button>';
