@@ -7,16 +7,10 @@
    "kanji": "研"
   },
   {
-   "id": "rapports",
-   "label": "Rapports",
-   "singulier": "Rapport",
-   "kanji": "報"
-  },
-  {
-   "id": "decouvertes",
-   "label": "Découvertes",
-   "singulier": "Découverte",
-   "kanji": "発"
+   "id": "lectures",
+   "label": "Lectures",
+   "singulier": "Lecture",
+   "kanji": "読"
   },
   {
    "id": "remarques",
@@ -49,6 +43,24 @@
    "modifie": "2026-12-08T18:00:00.000Z"
   },
   {
+   "id": "lectures/2026-12-07-lecture-le-cerveau-et-les-nerfs",
+   "rubrique": "lectures",
+   "titre": "Lecture : Le cerveau et les nerfs",
+   "date": "2026-12-07",
+   "auteur": "Arumi Tenzo",
+   "type": "Lecture",
+   "statut": "",
+   "tags": [
+    "lecture",
+    "anatomie",
+    "cerveau",
+    "nerfs"
+   ],
+   "contenu": "## Le livre\n\n*Le cerveau, maître du corps*, livre court et assez ancien. Beaucoup de passages restent vagues : l'auteur reconnaît lui-même qu'on connaît encore mal cette partie du corps.\n\n## Ce que dit le livre\n\n- Le cerveau commande le corps. Il est relié au reste par la colonne, puis par des fils appelés nerfs.\n- Les nerfs portent les ordres du cerveau aux muscles, et ramènent ce que le corps ressent.\n- Quand un nerf est coupé, la partie du corps qu'il touche ne bouge plus ou ne sent plus rien.\n\n## Mes observations\n\nLe livre ne dit presque rien sur la façon dont un nerf pourrait se réparer. L'auteur pense que c'est possible pour de petites coupures, sans en être sûr.\n\n## Mes déductions\n\nPour un membre greffé, les nerfs semblent être le point le plus incertain. Le sang et la chair peuvent peut-être se rejoindre, mais rien ne garantit que le cerveau puisse de nouveau commander le membre.\nIl faudra chercher d'autres textes sur ce sujet.\n",
+   "cree": "2026-12-07T18:00:00.000Z",
+   "modifie": "2026-12-07T18:00:00.000Z"
+  },
+  {
    "id": "recherches/2026-12-04-entretien-les-animaux-d-etude-conseils-de-sensei-dan-dan",
    "rubrique": "recherches",
    "titre": "Entretien : les animaux d'étude, conseils de Sensei Dan Dan",
@@ -70,8 +82,8 @@
    "modifie": "2026-12-04T18:00:00.000Z"
   },
   {
-   "id": "recherches/2026-12-02-lecture-les-tissus-animaux-et-leur-survie-hors-du-corps",
-   "rubrique": "recherches",
+   "id": "lectures/2026-12-02-lecture-les-tissus-animaux-et-leur-survie-hors-du-corps",
+   "rubrique": "lectures",
    "titre": "Lecture : les tissus animaux et leur survie hors du corps",
    "date": "2026-12-02",
    "auteur": "Arumi Tenzo",
@@ -109,6 +121,61 @@
    "modifie": "2026-11-30T18:00:00.000Z"
   },
   {
+   "id": "lectures/2026-11-29-lecture-les-organes-de-la-poitrine-et-du-ventre",
+   "rubrique": "lectures",
+   "titre": "Lecture : Les organes de la poitrine et du ventre",
+   "date": "2026-11-29",
+   "auteur": "Arumi Tenzo",
+   "type": "Lecture",
+   "statut": "",
+   "tags": [
+    "lecture",
+    "anatomie",
+    "organes"
+   ],
+   "contenu": "## Le livre\n\n*Planches des organes*, grand livre illustré de la bibliothèque, surtout composé de dessins annotés.\n\n## Ce que dit le livre\n\n- **Poumons** : ils font entrer l'air et sont protégés par les côtes.\n- **Estomac** : il reçoit la nourriture et commence à la défaire.\n- **Foie** : gros organe à droite sous les côtes, qui nettoie le sang.\n- **Reins** : deux organes dans le bas du dos, qui filtrent le sang.\n\n## Mes observations\n\nTous ces organes travaillent sur le sang d'une manière ou d'une autre. Le livre les présente comme les « ateliers » du corps.\n\n## Mes déductions\n\nLe sang qui arrive dans un bras ou une jambe a d'abord été préparé par ces organes. Un membre dépend donc du reste du corps pour vivre, même s'il paraît indépendant.\n",
+   "cree": "2026-11-29T18:00:00.000Z",
+   "modifie": "2026-11-29T18:00:00.000Z"
+  },
+  {
+   "id": "lectures/2026-11-28-lecture-etude-de-la-jambe-et-du-pied",
+   "rubrique": "lectures",
+   "titre": "Lecture : Étude de la jambe et du pied",
+   "date": "2026-11-28",
+   "auteur": "Arumi Tenzo",
+   "type": "Lecture",
+   "statut": "",
+   "tags": [
+    "lecture",
+    "anatomie",
+    "jambe",
+    "pied",
+    "greffe"
+   ],
+   "contenu": "## Le livre\n\n*Planches des membres inférieurs*, deuxième tome du même ouvrage que celui sur le bras.\n\n## Ce que dit le livre\n\n- La cuisse contient l'os le plus long et le plus solide du corps. Sous le genou, comme pour l'avant-bras, il y a deux os côte à côte.\n- Les muscles de la jambe sont les plus gros du corps : ils portent tout le poids et permettent de courir et de sauter.\n- Un très gros vaisseau passe dans la cuisse. Le livre le décrit comme l'un des plus importants du corps.\n- Le pied, comme la main, est fait de nombreux petits os.\n\n## Mes observations\n\nLa jambe et le bras se ressemblent beaucoup dans leur forme (un os en haut, deux os en bas, beaucoup de petits os au bout), mais la jambe est bâtie pour la force plus que pour la précision.\nLe livre rappelle que les ninjas envoient leur chakra sous la plante des pieds pour marcher sur les murs ou sur l'eau.\n\n## Mes déductions\n\nUne jambe greffée devrait supporter le poids du corps. La taille et la force du membre devraient donc être proches de l'ancien, sinon le corps serait déséquilibré.\nLe très gros vaisseau de la cuisse laisse penser qu'une jambe a besoin de beaucoup de sang : le temps sans circulation serait encore plus critique que pour un bras.\nLe chakra des pieds montre qu'ici aussi, le réseau de chakra devrait être reconnecté pour que le membre serve vraiment à un ninja.\n",
+   "cree": "2026-11-28T18:00:00.000Z",
+   "modifie": "2026-11-28T18:00:00.000Z"
+  },
+  {
+   "id": "lectures/2026-11-27-lecture-etude-du-bras-et-de-la-main",
+   "rubrique": "lectures",
+   "titre": "Lecture : Étude du bras et de la main",
+   "date": "2026-11-27",
+   "auteur": "Arumi Tenzo",
+   "type": "Lecture",
+   "statut": "",
+   "tags": [
+    "lecture",
+    "anatomie",
+    "bras",
+    "main",
+    "greffe"
+   ],
+   "contenu": "## Le livre\n\n*Planches des membres supérieurs*, livre d'anatomie de la bibliothèque, avec des dessins du bras vu de face, de dos et en coupe.\n\n## Ce que dit le livre\n\n- Le bras compte un grand os en haut, puis deux os côte à côte dans l'avant-bras, qui permettent de tourner la main.\n- La main est faite de très nombreux petits os, ce qui la rend précise mais fragile.\n- Les muscles qui font bouger les doigts se trouvent en grande partie dans l'avant-bras. Ils tirent sur les doigts par de longs tendons.\n- De gros vaisseaux et plusieurs nerfs descendent tout le long du bras jusqu'au bout des doigts.\n\n## Mes observations\n\nSur la planche en coupe, on voit qu'à un même endroit passent ensemble l'os, les muscles, les vaisseaux et les nerfs. Tout est très serré.\nLe livre précise aussi que les mains concentrent beaucoup de chakra, ce qui explique leur rôle dans la composition des signes.\n\n## Mes déductions\n\nPour rattacher un bras, il faudrait relier en même temps l'os, chaque muscle, les vaisseaux, les nerfs et le réseau de chakra. Un oubli rendrait le bras inutile, même s'il restait en place.\nLa main paraît la partie la plus difficile : beaucoup de petites pièces et beaucoup de chakra. Pour un ninja, un bras greffé qui ne permet plus de composer les signes ne servirait qu'à moitié.\n",
+   "cree": "2026-11-27T18:00:00.000Z",
+   "modifie": "2026-11-27T18:00:00.000Z"
+  },
+  {
    "id": "recherches/2026-11-26-cours-le-membre-perdu-avec-la-sensei-akari-fugasaki",
    "rubrique": "recherches",
    "titre": "Cours : le membre perdu, avec la sensei Akari Fugasaki",
@@ -124,9 +191,45 @@
     "amputation",
     "conservation"
    ],
-   "contenu": "## Objet de l'étude\n\nComprendre ce qui arrive au corps lorsqu'il perd un bras : ce que devient le chakra du membre, comment réagissent les vaisseaux, comment conserver un membre séparé et comment le couper proprement. Ces questions touchent directement mon projet d'initié, *le tissu d'expérimentation* : faire grandir un tissu, puis savoir le couper et le recoudre. Elles touchent aussi l'objectif final de ma voie, la greffe de membre.\n\n## Contexte\n\nJeudi 26 novembre, au domaine scientifique. J'ai profité de la présence de la sensei Akari Fugasaki pour l'interroger sur un sujet précis : le bras sectionné. Ses réponses tiennent en quatre points, que je reprends ici dans l'ordre où nous les avons abordés.\n\n## Ce que m'a appris la sensei\n\n### 1. Le chakra du membre perdu\n\nD'après ses recherches, le chakra qui alimentait le membre ne disparaît pas avec lui. Il se retrouve en surplus et se disperse dans le reste du corps. S'il circule bien, il se répartit sans dommage. S'il circule mal, il s'accumule et provoque des tensions et des douleurs.\n\n> ⚠ La sensei présente elle-même cette idée comme une hypothèse **encore non prouvée**. Je la consigne comme telle : à ne pas citer comme un fait établi.\n\n### 2. Les vaisseaux dépendent de la coupe\n\n| Type de séparation | Effet sur les vaisseaux | Suite probable |\n|---|---|---|\n| Arrachement | Vaisseaux déchirés, coupe irrégulière | Risque de nécrose et d'infection |\n| Amputation faite par un médecin | Coupe nette et maîtrisée | Cicatrisation propre |\n\n### 3. Conserver un membre séparé\n\nDeux conditions : un **lieu sain** et le **froid**. La sensei a cité en exemple la glace du Pays du Fer.\n\n### 4. Couper un membre\n\n- Ce geste revient à un **chirurgien**, jamais à quelqu'un qui improvise.\n- On coupe **toujours la circulation du sang avant la lame**.\n\n## Mes recherches du soir\n\nSitôt la discussion terminée, je suis allé à la bibliothèque. J'y ai passé la soirée sur des ouvrages consacrés à la circulation sanguine, pour mettre des images sur ce que la sensei venait de m'expliquer. J'en ai tiré un croquis du bras, de ses artères et de ses veines, avec le garrot placé au-dessus de la coupe.\n\n![Mon croquis : le bras, l'artère, la veine et le garrot](https://raw.githubusercontent.com/lulul13/arumi-tenzo-casier/main/images/2026-11-26-planche-bras.jpg)\n\n## Mes déductions\n\n- **Un membre, c'est de la chair, du sang et du chakra.** Le séparer du corps pose trois problèmes à la fois : la plaie, la circulation du sang et le chakra qui n'a plus où aller.\n- **La qualité de la coupe décide de la suite.** Une coupe nette, faite par un médecin, laisse des bords propres. Si je dois un jour recoudre un tissu, c'est sur ce genre de bords qu'il faudra travailler.\n- **Le froid achète du temps.** Un membre ne peut pas attendre indéfiniment hors du corps ; le froid et la propreté semblent être les deux seuls moyens de le préserver.\n- **L'ordre des gestes compte.** Arrêter le sang d'abord, couper ensuite : c'est la première règle de sécurité que je retiens pour toute intervention.\n\n## Questions restées ouvertes\n\n- Si le chakra du membre perdu se disperse, peut-il être guidé ou réorienté plutôt que de s'accumuler ?\n- Combien de temps un membre conservé au froid reste-t-il utilisable ?\n\n## Suite de l'étude\n\nComprendre le corps ne suffit pas : il me faut maintenant savoir **avec quoi** travailler. Prochaine étape : recenser le matériel médical existant.\n",
+   "contenu": "## Objet de l'étude\n\nComprendre ce qui arrive au corps lorsqu'il perd un bras : ce que devient le chakra du membre, comment réagissent les vaisseaux, comment conserver un membre séparé et comment le couper proprement. Ces questions touchent directement mon projet d'initié, *le tissu d'expérimentation* : faire grandir un tissu, puis savoir le couper et le recoudre. Elles touchent aussi l'objectif final de ma voie, la greffe de membre.\n\n## Contexte\n\nJeudi 26 novembre, au domaine scientifique. J'ai profité de la présence de la sensei Akari Fugasaki pour l'interroger sur un sujet précis : le bras sectionné. Ses réponses tiennent en quatre points, que je reprends ici dans l'ordre où nous les avons abordés.\n\n## Ce que m'a appris la sensei\n\n### 1. Le chakra du membre perdu\n\nD'après ses recherches, le chakra qui alimentait le membre ne disparaît pas avec lui. Il se retrouve en surplus et se disperse dans le reste du corps. S'il circule bien, il se répartit sans dommage. S'il circule mal, il s'accumule et provoque des tensions et des douleurs.\n\n> ⚠ La sensei présente elle-même cette idée comme une hypothèse **encore non prouvée**. Je la consigne comme telle : à ne pas citer comme un fait établi.\n\n### 2. Les vaisseaux dépendent de la coupe\n\n| Type de séparation | Effet sur les vaisseaux | Suite probable |\n|---|---|---|\n| Arrachement | Vaisseaux déchirés, coupe irrégulière | Risque de nécrose et d'infection |\n| Amputation faite par un médecin | Coupe nette et maîtrisée | Cicatrisation propre |\n\n### 3. Conserver un membre séparé\n\nDeux conditions : un **lieu sain** et le **froid**. La sensei a cité en exemple la glace du Pays du Fer.\n\n### 4. Couper un membre\n\n- Ce geste revient à un **chirurgien**, jamais à quelqu'un qui improvise.\n- On coupe **toujours la circulation du sang avant la lame**.\n\n## Mes recherches du soir\n\nSitôt la discussion terminée, je suis allé à la bibliothèque. J'y ai passé la soirée sur des ouvrages consacrés à la circulation sanguine, pour mettre des images sur ce que la sensei venait de m'expliquer. J'en ai tiré un croquis du bras, de ses artères et de ses veines, avec le garrot placé au-dessus de la coupe. Le détail de cette lecture est consigné à part, dans ma lecture *Le sang et ses chemins*.\n\n![Mon croquis : le bras, l'artère, la veine et le garrot](https://raw.githubusercontent.com/lulul13/arumi-tenzo-casier/main/images/2026-11-26-planche-bras.jpg)\n\n## Mes déductions\n\n- **Un membre, c'est de la chair, du sang et du chakra.** Le séparer du corps pose trois problèmes à la fois : la plaie, la circulation du sang et le chakra qui n'a plus où aller.\n- **La qualité de la coupe décide de la suite.** Une coupe nette, faite par un médecin, laisse des bords propres. Si je dois un jour recoudre un tissu, c'est sur ce genre de bords qu'il faudra travailler.\n- **Le froid achète du temps.** Un membre ne peut pas attendre indéfiniment hors du corps ; le froid et la propreté semblent être les deux seuls moyens de le préserver.\n- **L'ordre des gestes compte.** Arrêter le sang d'abord, couper ensuite : c'est la première règle de sécurité que je retiens pour toute intervention.\n\n## Questions restées ouvertes\n\n- Si le chakra du membre perdu se disperse, peut-il être guidé ou réorienté plutôt que de s'accumuler ?\n- Combien de temps un membre conservé au froid reste-t-il utilisable ?\n\n## Suite de l'étude\n\nComprendre le corps ne suffit pas : il me faut maintenant savoir **avec quoi** travailler. Prochaine étape : recenser le matériel médical existant.\n",
    "cree": "2026-11-26T18:00:00.000Z",
    "modifie": "2026-11-26T18:00:00.000Z"
+  },
+  {
+   "id": "lectures/2026-11-26-lecture-le-sang-et-ses-chemins",
+   "rubrique": "lectures",
+   "titre": "Lecture : Le sang et ses chemins",
+   "date": "2026-11-26",
+   "auteur": "Arumi Tenzo",
+   "type": "Lecture",
+   "statut": "",
+   "tags": [
+    "lecture",
+    "sang",
+    "cœur",
+    "circulation"
+   ],
+   "contenu": "## Le livre\n\n*Le sang et ses chemins*, ancien rouleau recopié en livre, rangé dans la partie médicale de la bibliothèque.\n\n## Ce que dit le livre\n\n- Le cœur est un muscle qui bat sans arrêt pour pousser le sang dans tout le corps.\n- Le sang part du cœur par les artères et y revient par les veines. Celui des artères est rouge vif, celui des veines plus sombre.\n- Un adulte possède environ cinq litres de sang.\n- Le sang apporte à chaque partie du corps ce dont elle a besoin pour vivre.\n\n## Mes observations\n\nL'auteur explique qu'une partie du corps privée de sang trop longtemps devient froide, change de couleur, puis meurt.\n\n## Mes déductions\n\nLe sang est ce qui garde chaque partie du corps en vie. Une partie séparée du corps n'a plus de sang qui circule : elle ne peut donc pas rester vivante longtemps. La question du temps semble essentielle.\n",
+   "cree": "2026-11-26T18:00:00.000Z",
+   "modifie": "2026-11-26T18:00:00.000Z"
+  },
+  {
+   "id": "lectures/2026-11-25-lecture-traite-des-os-et-des-muscles",
+   "rubrique": "lectures",
+   "titre": "Lecture : Traité des os et des muscles",
+   "date": "2026-11-25",
+   "auteur": "Arumi Tenzo",
+   "type": "Lecture",
+   "statut": "",
+   "tags": [
+    "lecture",
+    "anatomie",
+    "os",
+    "muscles"
+   ],
+   "contenu": "## Le livre\n\n*Traité des os et des muscles du corps humain*, ouvrage de la bibliothèque de la section, écrit par un ancien ninja médecin du village. Il contient surtout des planches dessinées.\n\n## Ce que dit le livre\n\n- Le corps adulte compte un peu plus de deux cents os. Ils forment la charpente du corps et protègent les organes.\n- Les os se rejoignent aux articulations. Certaines bougent beaucoup, comme l'épaule ou le genou, d'autres presque pas, comme celles du crâne.\n- Les muscles sont accrochés aux os par des tendons. Un muscle ne fait que tirer : pour plier puis tendre un membre, il en faut deux qui travaillent l'un contre l'autre.\n\n![Planche : le squelette et les muscles du corps humain](https://raw.githubusercontent.com/lulul13/arumi-tenzo-casier/main/images/2026-11-19-os-et-muscles.jpg)\n\n## Mes observations\n\nSur les planches, les zones où les os sont peu couverts (genoux, chevilles, poignets, nuque) sont aussi celles que l'auteur dit les plus souvent blessées.\n\n## Mes déductions\n\nChaque mouvement dépend à la fois d'un os, d'une articulation et d'au moins deux muscles. Un membre n'est donc pas une seule pièce mais un ensemble de parties qui doivent toutes fonctionner ensemble.\n",
+   "cree": "2026-11-25T18:00:00.000Z",
+   "modifie": "2026-11-25T18:00:00.000Z"
   },
   {
    "id": "recherches/2026-11-20-cours-des-cellules-a-l-organisme-avec-gamon-sensei",
@@ -146,134 +249,8 @@
    "contenu": "## Le cours\n\nCours donné par Gamon-sensei dans le laboratoire de la section scientifique, le soir du 20. Nous étions deux élèves : DanDan Daisun et moi.\n\n![Le laboratoire, au début du cours](https://raw.githubusercontent.com/lulul13/arumi-tenzo-casier/main/images/2026-11-20-01-laboratoire-debut-du-cours.jpg)\n\n## Ce qui a été présenté\n\n- **Les cellules** : le corps est fait de petites unités, chacune avec un rôle (muscle, nerf, peau, sang). Une cellule a une enveloppe, un intérieur et un noyau qui garde ses informations.\n- **Les tissus** : les cellules semblables forment quatre grands tissus. Le tissu de protection (la peau), le tissu musculaire (le mouvement), le tissu nerveux (les ordres) et le tissu de soutien, qui relie le tout.\n- **L'organisation du corps** : cellule, puis tissu, organe, système et enfin l'organisme entier. Les organes dépendent les uns des autres.\n- **Le microscope** : partir d'un faible grossissement pour trouver l'échantillon, puis aller vers le détail. Le but n'est pas de regarder, mais de comprendre ce qu'on voit.\n\n![La lame installée sur la platine du microscope](https://raw.githubusercontent.com/lulul13/arumi-tenzo-casier/main/images/2026-11-20-02-lame-sur-le-microscope.jpg)\n\n- **La pratique** : observation d'un petit morceau de peau de Gamon-sensei, puis d'une écaille de serpent apportée par DanDan.\n\n![L'écaille sortie délicatement de son bocal](https://raw.githubusercontent.com/lulul13/arumi-tenzo-casier/main/images/2026-11-20-03-ecaille-sortie-du-bocal.jpg)\n\n- **Le filtre fluorescent** : il permet de mieux voir ce qui se passe au niveau du chakra.\n\n![Observation avec le filtre fluorescent](https://raw.githubusercontent.com/lulul13/arumi-tenzo-casier/main/images/2026-11-20-05-filtre-fluorescent.jpg)\n\n## Mes observations\n\nSur la peau, j'ai pu distinguer les cellules et leurs noyaux. Gamon-sensei a jugé mon travail très bon.\nLa mise au point demande beaucoup de délicatesse : en allant trop vite, je devais tout reprendre. Le dernier grossissement s'est fait à deux, l'un sur la hauteur et l'autre sur la netteté, et il a fallu plusieurs essais pour se coordonner.\nL'écaille n'a pas une structure normale : les noyaux de ses cellules n'ont pas la taille de ceux d'une écaille ordinaire.\n\n## Mes déductions\n\nTout dans le corps est lié, de la cellule jusqu'à l'organisme. Un membre n'est donc pas qu'un ensemble d'os et de muscles : c'est un assemblage de tissus vivants qui doivent tous rester en vie et travailler ensemble.\nD'après DanDan, l'écaille vient d'un serpent lié à un ermite. Gamon-sensei pense connaître son maître : une personne qui vivrait dans un corps qui n'est pas le sien, et qui n'arriverait plus à y retenir sa force. Un corps étranger finirait donc par s'épuiser ou ne pas tenir.\nC'est un point important pour mes propres recherches : faire vivre une partie du corps dans un autre corps n'est peut-être pas aussi simple que de la rattacher.\n",
    "cree": "2026-11-20T18:00:00.000Z",
    "modifie": "2026-11-20T18:00:00.000Z"
-  },
-  {
-   "id": "recherches/2026-11-19-lecture-traite-des-os-et-des-muscles",
-   "rubrique": "recherches",
-   "titre": "Lecture : Traité des os et des muscles",
-   "date": "2026-11-19",
-   "auteur": "Arumi Tenzo",
-   "type": "Lecture",
-   "statut": "",
-   "tags": [
-    "lecture",
-    "anatomie",
-    "os",
-    "muscles"
-   ],
-   "contenu": "## Le livre\n\n*Traité des os et des muscles du corps humain*, ouvrage de la bibliothèque de la section, écrit par un ancien ninja médecin du village. Il contient surtout des planches dessinées.\n\n## Ce que dit le livre\n\n- Le corps adulte compte un peu plus de deux cents os. Ils forment la charpente du corps et protègent les organes.\n- Les os se rejoignent aux articulations. Certaines bougent beaucoup, comme l'épaule ou le genou, d'autres presque pas, comme celles du crâne.\n- Les muscles sont accrochés aux os par des tendons. Un muscle ne fait que tirer : pour plier puis tendre un membre, il en faut deux qui travaillent l'un contre l'autre.\n\n![Planche : le squelette et les muscles du corps humain](https://raw.githubusercontent.com/lulul13/arumi-tenzo-casier/main/images/2026-11-19-os-et-muscles.jpg)\n\n## Mes observations\n\nSur les planches, les zones où les os sont peu couverts (genoux, chevilles, poignets, nuque) sont aussi celles que l'auteur dit les plus souvent blessées.\n\n## Mes déductions\n\nChaque mouvement dépend à la fois d'un os, d'une articulation et d'au moins deux muscles. Un membre n'est donc pas une seule pièce mais un ensemble de parties qui doivent toutes fonctionner ensemble.\n",
-   "cree": "2026-11-19T18:00:00.000Z",
-   "modifie": "2026-11-19T18:00:00.000Z"
-  },
-  {
-   "id": "recherches/2026-11-19-lecture-le-sang-et-ses-chemins",
-   "rubrique": "recherches",
-   "titre": "Lecture : Le sang et ses chemins",
-   "date": "2026-11-19",
-   "auteur": "Arumi Tenzo",
-   "type": "Lecture",
-   "statut": "",
-   "tags": [
-    "lecture",
-    "sang",
-    "cœur",
-    "circulation"
-   ],
-   "contenu": "## Le livre\n\n*Le sang et ses chemins*, ancien rouleau recopié en livre, rangé dans la partie médicale de la bibliothèque.\n\n## Ce que dit le livre\n\n- Le cœur est un muscle qui bat sans arrêt pour pousser le sang dans tout le corps.\n- Le sang part du cœur par les artères et y revient par les veines. Celui des artères est rouge vif, celui des veines plus sombre.\n- Un adulte possède environ cinq litres de sang.\n- Le sang apporte à chaque partie du corps ce dont elle a besoin pour vivre.\n\n## Mes observations\n\nL'auteur explique qu'une partie du corps privée de sang trop longtemps devient froide, change de couleur, puis meurt.\n\n## Mes déductions\n\nLe sang est ce qui garde chaque partie du corps en vie. Une partie séparée du corps n'a plus de sang qui circule : elle ne peut donc pas rester vivante longtemps. La question du temps semble essentielle.\n",
-   "cree": "2026-11-19T18:00:00.000Z",
-   "modifie": "2026-11-19T18:00:00.000Z"
-  },
-  {
-   "id": "recherches/2026-11-19-lecture-le-reseau-de-chakra-et-les-points-tenketsu",
-   "rubrique": "recherches",
-   "titre": "Lecture : Le réseau de chakra et les points tenketsu",
-   "date": "2026-11-19",
-   "auteur": "Arumi Tenzo",
-   "type": "Lecture",
-   "statut": "",
-   "tags": [
-    "lecture",
-    "chakra",
-    "tenketsu"
-   ],
-   "contenu": "## Le livre\n\n*Du réseau de chakra dans le corps*, livre d'étude utilisé pour former les ninjas médecins.\n\n## Ce que dit le livre\n\n- Le chakra circule dans le corps par un réseau qui suit à peu près le chemin des vaisseaux sanguins.\n- Ce réseau compte 361 points tenketsu, par lesquels le chakra peut entrer et sortir.\n- Si un point est bloqué, le chakra ne passe plus dans cette zone.\n- Le réseau est invisible à l'œil nu. Seules certaines techniques ou pupilles particulières permettent de le voir.\n\n## Mes observations\n\nLe livre compare le réseau de chakra à un deuxième système sanguin, qui suit les mêmes routes que le premier.\n\n## Mes déductions\n\nSi le chakra suit le chemin du sang, alors chaque membre possède sa propre part du réseau. Un membre coupé perd aussi son lien avec le chakra du reste du corps. Il ne suffirait sans doute pas de réunir la chair : il faudrait aussi que le chakra puisse circuler à nouveau.\n",
-   "cree": "2026-11-19T18:00:00.000Z",
-   "modifie": "2026-11-19T18:00:00.000Z"
-  },
-  {
-   "id": "recherches/2026-11-19-lecture-les-organes-de-la-poitrine-et-du-ventre",
-   "rubrique": "recherches",
-   "titre": "Lecture : Les organes de la poitrine et du ventre",
-   "date": "2026-11-19",
-   "auteur": "Arumi Tenzo",
-   "type": "Lecture",
-   "statut": "",
-   "tags": [
-    "lecture",
-    "anatomie",
-    "organes"
-   ],
-   "contenu": "## Le livre\n\n*Planches des organes*, grand livre illustré de la bibliothèque, surtout composé de dessins annotés.\n\n## Ce que dit le livre\n\n- **Poumons** : ils font entrer l'air et sont protégés par les côtes.\n- **Estomac** : il reçoit la nourriture et commence à la défaire.\n- **Foie** : gros organe à droite sous les côtes, qui nettoie le sang.\n- **Reins** : deux organes dans le bas du dos, qui filtrent le sang.\n\n## Mes observations\n\nTous ces organes travaillent sur le sang d'une manière ou d'une autre. Le livre les présente comme les « ateliers » du corps.\n\n## Mes déductions\n\nLe sang qui arrive dans un bras ou une jambe a d'abord été préparé par ces organes. Un membre dépend donc du reste du corps pour vivre, même s'il paraît indépendant.\n",
-   "cree": "2026-11-19T18:00:00.000Z",
-   "modifie": "2026-11-19T18:00:00.000Z"
-  },
-  {
-   "id": "recherches/2026-11-19-lecture-etude-du-bras-et-de-la-main",
-   "rubrique": "recherches",
-   "titre": "Lecture : Étude du bras et de la main",
-   "date": "2026-11-19",
-   "auteur": "Arumi Tenzo",
-   "type": "Lecture",
-   "statut": "",
-   "tags": [
-    "lecture",
-    "anatomie",
-    "bras",
-    "main",
-    "greffe"
-   ],
-   "contenu": "## Le livre\n\n*Planches des membres supérieurs*, livre d'anatomie de la bibliothèque, avec des dessins du bras vu de face, de dos et en coupe.\n\n## Ce que dit le livre\n\n- Le bras compte un grand os en haut, puis deux os côte à côte dans l'avant-bras, qui permettent de tourner la main.\n- La main est faite de très nombreux petits os, ce qui la rend précise mais fragile.\n- Les muscles qui font bouger les doigts se trouvent en grande partie dans l'avant-bras. Ils tirent sur les doigts par de longs tendons.\n- De gros vaisseaux et plusieurs nerfs descendent tout le long du bras jusqu'au bout des doigts.\n\n## Mes observations\n\nSur la planche en coupe, on voit qu'à un même endroit passent ensemble l'os, les muscles, les vaisseaux et les nerfs. Tout est très serré.\nLe livre précise aussi que les mains concentrent beaucoup de points tenketsu, ce qui explique leur rôle dans la composition des signes.\n\n## Mes déductions\n\nPour rattacher un bras, il faudrait relier en même temps l'os, chaque muscle, les vaisseaux, les nerfs et le réseau de chakra. Un oubli rendrait le bras inutile, même s'il restait en place.\nLa main paraît la partie la plus difficile : beaucoup de petites pièces et beaucoup de chakra. Pour un ninja, un bras greffé qui ne permet plus de composer les signes ne servirait qu'à moitié.\n",
-   "cree": "2026-11-19T18:00:00.000Z",
-   "modifie": "2026-11-19T18:00:00.000Z"
-  },
-  {
-   "id": "recherches/2026-11-19-lecture-etude-de-la-jambe-et-du-pied",
-   "rubrique": "recherches",
-   "titre": "Lecture : Étude de la jambe et du pied",
-   "date": "2026-11-19",
-   "auteur": "Arumi Tenzo",
-   "type": "Lecture",
-   "statut": "",
-   "tags": [
-    "lecture",
-    "anatomie",
-    "jambe",
-    "pied",
-    "greffe"
-   ],
-   "contenu": "## Le livre\n\n*Planches des membres inférieurs*, deuxième tome du même ouvrage que celui sur le bras.\n\n## Ce que dit le livre\n\n- La cuisse contient l'os le plus long et le plus solide du corps. Sous le genou, comme pour l'avant-bras, il y a deux os côte à côte.\n- Les muscles de la jambe sont les plus gros du corps : ils portent tout le poids et permettent de courir et de sauter.\n- Un très gros vaisseau passe dans la cuisse. Le livre le décrit comme l'un des plus importants du corps.\n- Le pied, comme la main, est fait de nombreux petits os.\n\n## Mes observations\n\nLa jambe et le bras se ressemblent beaucoup dans leur forme (un os en haut, deux os en bas, beaucoup de petits os au bout), mais la jambe est bâtie pour la force plus que pour la précision.\nLe livre rappelle que les ninjas envoient leur chakra sous la plante des pieds pour marcher sur les murs ou sur l'eau.\n\n## Mes déductions\n\nUne jambe greffée devrait supporter le poids du corps. La taille et la force du membre devraient donc être proches de l'ancien, sinon le corps serait déséquilibré.\nLe très gros vaisseau de la cuisse laisse penser qu'une jambe a besoin de beaucoup de sang : le temps sans circulation serait encore plus critique que pour un bras.\nLe chakra des pieds montre qu'ici aussi, le réseau de chakra devrait être reconnecté pour que le membre serve vraiment à un ninja.\n",
-   "cree": "2026-11-19T18:00:00.000Z",
-   "modifie": "2026-11-19T18:00:00.000Z"
-  },
-  {
-   "id": "recherches/2026-11-19-lecture-le-cerveau-et-les-nerfs",
-   "rubrique": "recherches",
-   "titre": "Lecture : Le cerveau et les nerfs",
-   "date": "2026-11-19",
-   "auteur": "Arumi Tenzo",
-   "type": "Lecture",
-   "statut": "",
-   "tags": [
-    "lecture",
-    "anatomie",
-    "cerveau",
-    "nerfs"
-   ],
-   "contenu": "## Le livre\n\n*Le cerveau, maître du corps*, livre court et assez ancien. Beaucoup de passages restent vagues : l'auteur reconnaît lui-même qu'on connaît encore mal cette partie du corps.\n\n## Ce que dit le livre\n\n- Le cerveau commande le corps. Il est relié au reste par la colonne, puis par des fils appelés nerfs.\n- Les nerfs portent les ordres du cerveau aux muscles, et ramènent ce que le corps ressent.\n- Quand un nerf est coupé, la partie du corps qu'il touche ne bouge plus ou ne sent plus rien.\n\n## Mes observations\n\nLe livre ne dit presque rien sur la façon dont un nerf pourrait se réparer. L'auteur pense que c'est possible pour de petites coupures, sans en être sûr.\n\n## Mes déductions\n\nPour un membre greffé, les nerfs semblent être le point le plus incertain. Le sang et la chair peuvent peut-être se rejoindre, mais rien ne garantit que le cerveau puisse de nouveau commander le membre.\nIl faudra chercher d'autres textes sur ce sujet.\n",
-   "cree": "2026-11-19T18:00:00.000Z",
-   "modifie": "2026-11-19T18:00:00.000Z"
   }
  ],
  "corbeille": [],
- "maj": "2026-12-12T15:30:00.000Z"
+ "maj": "2026-12-12T15:40:00.000Z"
 }
