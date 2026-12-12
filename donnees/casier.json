@@ -1,6 +1,12 @@
 {
  "rubriques": [
   {
+   "id": "recherches",
+   "label": "Rapports de recherche",
+   "singulier": "Rapport de recherche",
+   "kanji": "研"
+  },
+  {
    "id": "rapports",
    "label": "Rapports",
    "singulier": "Rapport",
@@ -21,71 +27,253 @@
  ],
  "entrees": [
   {
-   "id": "rapports/2026-11-17-exemple-rapport-journalier",
-   "rubrique": "rapports",
-   "titre": "Exemple – Rapport journalier",
-   "date": "2026-11-17",
+   "id": "recherches/2026-12-08-recherche-meridiens-tenketsu-et-regeneration-des-tissus",
+   "rubrique": "recherches",
+   "titre": "Recherche : méridiens, tenketsu et régénération des tissus",
+   "date": "2026-12-08",
    "auteur": "Arumi Tenzo",
-   "type": "Journalier",
+   "type": "Recherche",
    "statut": "",
    "tags": [
-    "exemple",
-    "laboratoire"
+    "recherche",
+    "chakra",
+    "méridiens",
+    "tenketsu",
+    "tissus",
+    "cicatrisation",
+    "régénération",
+    "lézard"
    ],
-   "contenu": "> Ceci est un **exemple**. Tu peux supprimer ce fichier quand tu ajoutes tes vrais rapports.\n\n## Activités du jour\n\n- Analyse des échantillons ramenés par l'équipe de reconnaissance.\n- Inventaire des fioles du laboratoire.\n\n## Observations\n\nLes échantillons présentent une coloration bleutée inhabituelle.\n\n## À faire demain\n\n- [ ] Comparer avec les archives\n- [ ] Prévenir le chef de la Scientifique\n",
-   "cree": "2026-11-17T12:00:00.000Z",
-   "modifie": "2026-11-17T12:00:00.000Z"
+   "contenu": "## Objet de l'étude\n\nSuivre la piste donnée par Sensei Dan Dan : comprendre **les méridiens et les tenketsu**, trouver le rôle du chakra dans la régénération, puis comprendre **comment un tissu se reforme**. Ces bases servent toutes les étapes de mon projet, et surtout la culture du tissu.\n\n## Contexte et méthode\n\nJ'ai cherché quelqu'un pour m'enseigner ce sujet, sans succès : personne n'avait le temps, ou personne ne le connaissait vraiment. J'ai donc travaillé seul. Pendant plusieurs jours, jusqu'au mardi 8 décembre, j'ai parcouru la bibliothèque du domaine scientifique rayon après rayon, jusqu'aux étagères du fond où dorment les ouvrages que plus personne n'emprunte. J'y ai trouvé des recueils plus poussés que les manuels de base lus jusque-là.\n\nSur les méridiens et les tenketsu, aucun livre ne disait tout, et certains se contredisaient. Je me suis souvenu du conseil de Sensei Shuya : **un seul ouvrage ne suffit jamais**. J'ai donc ouvert côte à côte trois sources :\n\n1. un vieux **traité d'anatomie du chakra** ;\n2. un **recueil de notes de ninjas médecins** ;\n3. un **ouvrage tiré de témoignages de porteurs de dōjutsu**, qui voient le réseau de chakra.\n\nJe n'ai retenu comme sûr que ce sur quoi les trois s'accordaient. Le reste est noté à part, dans une colonne « À vérifier ».\n\n## 1. Les méridiens et les tenketsu\n\n### Ce sur quoi les trois sources s'accordent\n\n- **L'origine du chakra.** Il naît du mélange de deux énergies : l'énergie physique, tirée des cellules du corps, et l'énergie spirituelle.\n- **Les méridiens.** Le chakra circule dans un réseau qui parcourt tout le corps et relie les organes. Il suit le même sens que le sang, sans se confondre avec ses vaisseaux.\n- **Les tenketsu.** Le long de ce réseau se trouvent **361 points** minuscules par lesquels le chakra peut être libéré, bloqué ou relancé.\n\n### Le point demandé par Sensei Dan Dan\n\nC'est le recueil des ninjas médecins qui l'apportait :\n\n- Là où un tissu est blessé, **les méridiens le sont aussi**, et le chakra circule mal autour de la plaie.\n- Une blessure guérit **plus vite** quand le chakra du secteur circule bien.\n\nCela rejoint ce que m'avait dit la sensei Akari Fugasaki sur le membre perdu : un chakra qui circule mal s'accumule et fait souffrir. Une bonne circulation du chakra semble donc nécessaire à la fois pour soulager et pour guérir.\n\n### À vérifier\n\n- L'emplacement exact de certains points.\n- Le rôle précis de chaque secteur du corps, qui varie d'un livre à l'autre.\n\n## 2. Les tissus et leur régénération\n\nJ'ai trouvé un recueil plus complet que celui lu le 2 décembre.\n\n### Tous les tissus ne se réparent pas de la même façon\n\n| Tissu | Capacité à se réparer |\n|---|---|\n| Peau | Se renouvelle facilement |\n| Muscle | Répare mal |\n| Nerf | Ne repousse presque pas |\n\n### Les quatre temps de la cicatrisation\n\n| Temps | Ce qui se passe |\n|---|---|\n| 1. Le sang se fige | La plaie cesse de saigner, un caillot la ferme |\n| 2. La zone gonfle et se nettoie | Le corps chasse les saletés et les tissus morts |\n| 3. Le tissu nouveau pousse | Il repousse **depuis les bords** de la plaie |\n| 4. La consolidation | Lente, le nouveau tissu se renforce |\n\nBrusquer une étape donne souvent une **cicatrice mal formée**.\n\n### Ce que fait le chakra médical\n\nLe livre évoquait les soins des ninjas médecins sans en livrer le détail. J'en retiens deux choses, que j'ai soulignées deux fois :\n\n- Le chakra **ne crée pas un tissu à partir de rien**. Il accélère ce que le corps fait déjà, en poussant les cellules à se diviser plus vite.\n- **Une cellule ne peut pas se diviser à l'infini.**\n\n### Le cas du lézard\n\nUn chapitre parlait des lézards, ceux que Sensei Dan Dan m'avait conseillés. Leur queue repousse à partir d'une petite masse de cellules au bout du moignon, mais l'os y est remplacé par un simple **tube de cartilage**. Le corps reconstruit, il ne recopie pas.\n\n## Mes déductions\n\n- **Le chakra est un accélérateur, pas un créateur.** Pour faire grandir mon tissu, il me faudra d'abord un tissu vivant, qui se divise déjà de lui-même. Le chakra ne fera qu'accélérer ce mouvement.\n- **Accélérer a un coût.** Si une cellule ne peut pas se diviser à l'infini, pousser trop fort, trop longtemps, pourrait épuiser le tissu. Brusquer la cicatrisation donne déjà de mauvaises cicatrices : il faudra doser.\n- **Commencer par la peau.** C'est le tissu qui se renouvelle le plus facilement, donc le meilleur candidat pour un premier essai. Le nerf, qui ne repousse presque pas, sera le vrai obstacle de la greffe de membre.\n- **Observer les bords.** Le livre du 2 décembre et celui-ci le disent tous deux : un tissu repousse par ses bords. C'est là que se mesurera la croissance.\n- **Une chose repoussée n'est pas forcément identique.** Le lézard reconstruit avec du cartilage là où il y avait de l'os. Un tissu cultivé pourrait lui aussi repousser différemment de l'original : il faudra le vérifier au microscope.\n\n## La limite des livres\n\nSur la question qui m'intéresse le plus, **comment le chakra agit sur un tissu déjà séparé du corps**, les livres s'arrêtent. Cette partie, il faudra la trouver par l'expérience.\n\n## Bilan de mes connaissances\n\n- [x] Le matériel nécessaire (30 novembre)\n- [x] Comment un tissu survit hors du corps (2 décembre)\n- [x] Les bases du réseau de chakra et son rôle dans la guérison\n- [x] Comment un tissu cicatrise et repousse\n- [ ] Un sujet d'étude : un reptile, déjà mort, comme le conseillait Sensei Dan Dan\n\n## Suite de l'étude\n\nAvant de passer à l'expérimentation, il me manque un sujet d'étude. Cette recherche, je la mènerai seul.\n\nSensei Dan Dan a quitté ce monde. Je l'ai appris avec beaucoup de tristesse. C'est lui qui m'avait orienté vers les reptiles, lui qui m'avait parlé des tenketsu, lui qui m'avait proposé de m'aider à trouver mon premier sujet. Il m'a beaucoup aidé, et je n'ai pas eu le temps de le lui dire.\n\nJ'ai refermé mon carnet sur le croquis du lézard dessiné après notre conversation. Je poursuivrai ce qu'il m'a aidé à commencer.\n",
+   "cree": "2026-12-08T18:00:00.000Z",
+   "modifie": "2026-12-08T18:00:00.000Z"
   },
   {
-   "id": "rapports/2026-11-16-exemple-rapport-hebdomadaire",
-   "rubrique": "rapports",
-   "titre": "Exemple – Rapport hebdomadaire (semaine 46)",
-   "date": "2026-11-16",
+   "id": "recherches/2026-12-04-entretien-les-animaux-d-etude-conseils-de-sensei-dan-dan",
+   "rubrique": "recherches",
+   "titre": "Entretien : les animaux d'étude, conseils de Sensei Dan Dan",
+   "date": "2026-12-04",
    "auteur": "Arumi Tenzo",
-   "type": "Hebdomadaire",
+   "type": "Entretien",
    "statut": "",
    "tags": [
-    "exemple",
-    "bilan"
+    "entretien",
+    "animaux",
+    "reptiles",
+    "chakra",
+    "tenketsu",
+    "méridiens",
+    "éthique"
    ],
-   "contenu": "> Exemple de rapport hebdomadaire. À supprimer quand tu veux.\n\n## Résumé de la semaine\n\nSemaine calme, trois analyses terminées.\n\n| Jour | Activité | Résultat |\n|------|----------|----------|\n| Lundi | Analyse de sang | Normal |\n| Mercredi | Étude d'un parchemin | En cours |\n| Vendredi | Test d'antidote | Réussi |\n\n## Points importants\n\n1. Le stock d'herbes médicinales est bas.\n2. Une nouvelle recrue rejoint la division.\n",
-   "cree": "2026-11-16T12:00:00.000Z",
-   "modifie": "2026-11-16T12:00:00.000Z"
+   "contenu": "## Objet de l'étude\n\nSavoir **sur quoi travailler** : quels animaux pourraient fournir les tissus de mes expériences. C'est la deuxième étape de mon projet, le prélèvement.\n\n## Contexte\n\nJe n'avais trouvé personne pour m'en apprendre davantage sur la culture des tissus, et j'avais continué seul. Mes lectures me donnaient des bases, mais pas de réponse concrète à cette question. Jeudi 3 décembre, j'ai croisé Sensei Dan Dan au laboratoire du domaine scientifique et j'en ai profité pour la lui poser : **quels animaux pourraient servir à mes expériences ?**\n\n![Avec Sensei Dan Dan, au laboratoire du domaine scientifique](https://raw.githubusercontent.com/lulul13/arumi-tenzo-casier/main/images/2026-12-04-arumi-et-dandan.jpg)\n\n## Ce que m'a conseillé Sensei Dan Dan\n\n### 1. Les reptiles\n\nPour lui, les reptiles seraient propices à l'étude. Beaucoup ont déjà des **propriétés régénératrices**, et leurs tissus seraient sans doute plus intéressants à observer que d'autres. Le lézard, dont la queue repousse, en est l'exemple le plus connu.\n\nIl a évoqué une **écaille de serpent assez particulière** en sa possession, sans pouvoir me la confier comme ça. Cela me rappelle l'écaille qu'il avait apportée au cours de Gamon-sensei le 20 novembre, dont les noyaux n'avaient pas la taille de ceux d'une écaille ordinaire.\n\n### 2. Le chakra : tenketsu et méridiens\n\nSi je veux un jour **forcer** un tissu à se reformer, il me faudra comprendre les tenketsu et les méridiens :\n\n- Selon le secteur du corps, ils n'ont pas le même rôle.\n- Certains secteurs **favorisent la régénération**.\n- À moi de me renseigner sur ce secteur, puis de le comprendre sur le plan **anatomique**.\n\n### 3. Son aide, et une règle\n\nEn me quittant, il m'a proposé de m'aider à trouver un petit reptile, avec une règle, la première et la plus importante :\n\n> **On ne s'attaque pas à des êtres vivants. Les animaux étudiés devront déjà être morts.**\n\n## Mes déductions\n\n- **Le reptile devient mon sujet d'étude privilégié.** Si son corps sait déjà se régénérer, ses tissus devraient mieux se prêter à la culture, et je pourrai comparer ce qu'il fait seul avec ce que j'obtiendrai.\n- **La règle change ma façon de prélever.** Le livre du 2 décembre recommandait une chair jeune et saine, prise sur un animal en bonne santé. Avec un animal déjà mort, le **temps** devient décisif : il faudra prélever vite, sur un animal mort depuis peu et sain, et garder le prélèvement au froid et au propre en attendant, comme pour le membre conservé dont m'avait parlé la sensei Akari.\n- **Le chakra est la pièce qui manque à mes lectures.** Mes livres expliquaient comment garder un tissu en vie, pas comment le faire grandir. Le rôle des méridiens dans la régénération pourrait être la réponse.\n\n## Questions restées ouvertes\n\n- Quel secteur du corps, et quels tenketsu, favorisent la régénération ?\n- Le tissu d'un reptile se cultive-t-il différemment de celui d'un autre animal ?\n- Que contient cette écaille de serpent particulière ?\n\n## Suite de l'étude\n\nJ'ai noté ces conseils dans mon carnet, sous mes questions restées sans réponse, et dessiné à côté un petit lézard dont la queue repousse. Je sais désormais par où commencer :\n\n- [ ] Me renseigner sur les tenketsu et les méridiens, et sur le secteur qui favorise la régénération\n- [ ] Comprendre ce secteur sur le plan anatomique\n- [ ] Trouver un petit reptile, déjà mort\n",
+   "cree": "2026-12-04T18:00:00.000Z",
+   "modifie": "2026-12-04T18:00:00.000Z"
   },
   {
-   "id": "decouvertes/2026-11-15-exemple-decouverte",
-   "rubrique": "decouvertes",
-   "titre": "Exemple – Plante inconnue près de la forêt",
-   "date": "2026-11-15",
+   "id": "recherches/2026-12-02-lecture-les-tissus-animaux-et-leur-survie-hors-du-corps",
+   "rubrique": "recherches",
+   "titre": "Lecture : les tissus animaux et leur survie hors du corps",
+   "date": "2026-12-02",
    "auteur": "Arumi Tenzo",
-   "type": "Botanique",
-   "statut": "en cours d'étude",
-   "tags": [
-    "exemple",
-    "plante",
-    "forêt"
-   ],
-   "contenu": "> Exemple de découverte. À supprimer quand tu veux.\n\nUne plante aux feuilles argentées a été trouvée à l'est du village.\n\n## Propriétés observées\n\n- Effet calmant léger\n- **Toxique** en grande quantité\n",
-   "cree": "2026-11-15T12:00:00.000Z",
-   "modifie": "2026-11-15T12:00:00.000Z"
-  },
-  {
-   "id": "remarques/2026-11-14-exemple-remarque",
-   "rubrique": "remarques",
-   "titre": "Exemple – Rangement du laboratoire",
-   "date": "2026-11-14",
-   "auteur": "Arumi Tenzo",
-   "type": "",
+   "type": "Lecture",
    "statut": "",
    "tags": [
-    "exemple",
-    "organisation"
+    "lecture",
+    "tissus",
+    "culture",
+    "survie",
+    "régénération"
    ],
-   "contenu": "> Exemple de remarque. À supprimer quand tu veux.\n\nMerci de bien étiqueter chaque fiole avec la date et le nom de la personne qui l'a préparée.\n",
-   "cree": "2026-11-14T12:00:00.000Z",
-   "modifie": "2026-11-14T12:00:00.000Z"
+   "contenu": "## Objet de l'étude\n\nComprendre comment un tissu peut **rester vivant et grandir une fois séparé du corps**. C'est la troisième étape de mon projet, la culture, et sans elle le reste ne sert à rien.\n\n## Le livre et le contexte\n\nMercredi 2 décembre, j'ai emprunté à la bibliothèque un ouvrage sur les tissus animaux. Je l'ai lu dehors, assis dans l'herbe, le dos contre le long mur blanc du domaine scientifique, à l'ombre du toit de tuiles.\n\n## Ce que dit le livre\n\n### 1. Un tissu séparé reste vivant un temps\n\nÀ trois conditions :\n\n- **Être nourri.** Dans le corps, c'est le sang qui lui apporte ce dont il a besoin. Une fois séparé, il faut lui apporter cette nourriture autrement.\n- **Être gardé au chaud.** Le froid conserve, mais un tissu qui doit vivre a besoin de chaleur.\n- **Être à l'abri de toute saleté.** Un tissu séparé n'a plus aucune défense : la moindre saleté le contamine.\n\n### 2. Un petit fragment survit mieux qu'un gros\n\nLa nourriture pénètre le tissu par sa surface. Dans un petit fragment, elle atteint le centre. Dans un gros, elle s'arrête en chemin et le cœur du morceau meurt, même si ses bords restent vivants.\n\n### 3. La chair jeune et saine repousse mieux\n\nUne chair jeune et saine, prise sur un animal en bonne santé, repousse plus volontiers, et elle repousse **par ses bords**.\n\n## Mes observations\n\nL'ouvrage reste vague sur l'essentiel : **comment faire réellement grandir ce tissu, et à quel rythme**. Il explique comment le garder en vie, pas comment le faire pousser.\n\n## Mes déductions\n\n- **Prélever petit.** Le fragment de départ doit être assez petit pour que la nourriture l'atteigne jusqu'au centre. Mieux vaut un petit tissu vivant qu'un gros tissu mort au milieu.\n- **Choisir un tissu jeune et sain**, sur un animal en bonne santé.\n- **Garder le tissu fermé et propre.** La coupelle de verre recensée le 30 novembre doit rester couverte, et tout ce qui la touche doit être propre.\n- **Chaud pour vivre, froid pour conserver.** La sensei Akari m'avait appris qu'on conserve un membre au froid. Ce livre dit qu'un tissu a besoin de chaleur pour vivre. Ce n'est pas une contradiction : le froid **ralentit** le tissu pour le garder en attente, la chaleur le **fait vivre**. Il faudra savoir à quel moment passer de l'un à l'autre.\n- **Observer les bords.** Si le tissu repousse par ses bords, c'est là que je devrai mesurer sa croissance.\n\n## Questions restées ouvertes\n\nNotées en marge de mon carnet :\n\n- Comment faire réellement grandir un tissu, et non seulement le garder en vie ?\n- À quel rythme pousse-t-il ?\n- De quelle nourriture a-t-il besoin, et à quelle fréquence ?\n- Combien de temps reste-t-il vivant hors du corps ?\n\n## Suite de l'étude\n\nPour aller plus loin, il me faut l'avis d'un sensei qui connaisse ce domaine. En attendant, je laisse ces hypothèses en suspens.\n",
+   "cree": "2026-12-02T18:00:00.000Z",
+   "modifie": "2026-12-02T18:00:00.000Z"
+  },
+  {
+   "id": "recherches/2026-11-30-materiel-recensement-des-instruments-medicaux-utiles-a-mon-p",
+   "rubrique": "recherches",
+   "titre": "Matériel : recensement des instruments médicaux utiles à mon projet",
+   "date": "2026-11-30",
+   "auteur": "Arumi Tenzo",
+   "type": "Matériel",
+   "statut": "",
+   "tags": [
+    "matériel",
+    "instruments",
+    "chirurgie",
+    "suture",
+    "conservation",
+    "observation"
+   ],
+   "contenu": "## Objet de l'étude\n\nÉtablir la liste du matériel médical qui existe et qui pourrait servir à mon projet d'initié, *le tissu d'expérimentation*. C'est la première étape de ce projet : savoir ce qu'il faut réunir avant de prélever, de cultiver puis de tester un tissu.\n\n## Contexte\n\nDepuis ma leçon avec la sensei Akari Fugasaki, une question ne me quittait plus : **avec quoi travailler ?** Comprendre le corps ne suffit pas. Pour faire grandir un tissu, le couper puis le recoudre, je dois savoir quels outils existent, à quoi ils servent et lesquels me seront vraiment utiles.\n\nLundi 30 novembre, j'ai emprunté à la bibliothèque quelques ouvrages de soins : de vieux manuels de chirurgie et des catalogues d'instruments recopiés à la main. Je me suis installé à une table de la terrasse couverte du domaine scientifique et j'y ai travaillé jusque tard dans la soirée.\n\n## Méthode\n\nPour chaque instrument, j'ai cherché à savoir trois choses :\n\n1. **Le reconnaître** à sa forme.\n2. **Savoir à quoi il sert**, et dans quel geste.\n3. **Juger s'il peut servir à mon projet**, de près ou de loin.\n\nJ'ai tout noté, y compris les instruments rares dont rien ne garantit que je pourrai un jour me les procurer : je voulais d'abord savoir ce qui existe. J'ai ensuite classé mes notes par usage, en cinq planches, sur une grande feuille.\n\n![Mon compte rendu : le matériel médical en cinq planches](https://raw.githubusercontent.com/lulul13/arumi-tenzo-casier/main/images/2026-11-30-materiel-medical.jpg)\n\n## Planche I · Couper\n\n| Instrument | À quoi il sert | Intérêt pour mon projet |\n|---|---|---|\n| Scalpel | Petite lame fixe et très tranchante, pour une incision nette et précise | **Essentiel** : prélever le fragment de tissu, puis faire l'entaille de l'épreuve |\n| Bistouri courbe | Lame recourbée, pour inciser en suivant une courbe | Utile pour découper un contour, moins indispensable que le scalpel |\n| Ciseaux droits | Couper les fils, les compresses, les bandages | Utile au quotidien |\n| Ciseaux courbes | Découper au ras d'une surface sans l'abîmer | Utile pour détacher proprement un fragment |\n| Lancette | Petite lame pointue, pour piquer ou ouvrir une très petite plaie | Possible pour de très petites incisions |\n| Scie à os | Couper un os lors d'une amputation | Inutile au tissu d'expérimentation, mais à connaître pour la greffe de membre, plus tard |\n\n## Planche II · Saisir et écarter\n\n| Instrument | À quoi il sert | Intérêt pour mon projet |\n|---|---|---|\n| Pince à disséquer | Tenir un tissu sans le percer | **Essentiel** : manipuler le fragment sans l'abîmer |\n| Pince à griffes | Tenir fermement un tissu résistant, comme la peau | Prise sûre, mais ses dents marquent le tissu : à éviter sur un petit fragment |\n| Pince fine | Saisir de très petits éléments, un fil, un débris | **Essentiel** à l'échelle d'un petit tissu |\n| Écarteur | Maintenir ouverts les bords d'une plaie | Peu utile sur un petit fragment |\n| Crochet | Soulever ou écarter un vaisseau, un tendon | Peu utile pour l'instant |\n| Sonde | Explorer la profondeur et le trajet d'une plaie | Utile pour vérifier une entaille |\n\n## Planche III · Arrêter le sang et recoudre\n\n| Instrument | À quoi il sert | Intérêt pour mon projet |\n|---|---|---|\n| Garrot | Serrer un membre en amont pour arrêter la circulation | C'est la règle de la sensei Akari : couper le sang **avant** la lame |\n| Pince hémostatique | Pincer un vaisseau qui saigne et le garder fermé | Pour plus tard, sur un sujet plus grand |\n| Fil de soie | Fil de suture, pour recoudre ou nouer | **Essentiel** : recoudre l'entaille de l'épreuve |\n| Aiguilles courbes | Passer le fil dans le tissu en un seul mouvement tournant | **Essentiel**, avec le fil |\n| Porte-aiguille | Tenir l'aiguille fermement et avec précision | **Essentiel** : une aiguille si petite ne se tient pas aux doigts |\n| Ligature | Nouer un fil autour d'un vaisseau pour le fermer | À connaître pour la chirurgie des membres |\n\n## Planche IV · Panser et conserver\n\n| Instrument | À quoi il sert | Intérêt pour mon projet |\n|---|---|---|\n| Bandages | Maintenir un pansement, soutenir | Secondaire |\n| Compresses | Absorber le sang, nettoyer, protéger une plaie | Utile pendant l'épreuve |\n| Attelle | Immobiliser un membre | Inutile pour l'instant |\n| Coupelle de verre | Récipient peu profond et transparent | **Essentiel** : ce sera la boîte de culture du tissu |\n| Bocal de conservation | Garder un prélèvement fermé, à l'abri | Conserver un prélèvement en attendant de l'utiliser |\n| Fiole | Contenir et doser un liquide | Garder le liquide qui nourrira le tissu |\n\n## Planche V · Observer et préparer\n\n| Instrument | À quoi il sert | Intérêt pour mon projet |\n|---|---|---|\n| Microscope | Voir les cellules et leurs noyaux | **Essentiel** : je l'ai déjà utilisé au cours de Gamon-sensei |\n| Loupe | Grossir sans préparation | Contrôle rapide du tissu chaque jour |\n| Lamelles de verre | Préparer un échantillon pour le microscope | **Essentiel**, avec le microscope |\n| Mortier et pilon | Broyer des ingrédients | Préparer onguents et mélanges |\n| Balance | Peser et doser avec précision | Doser toujours de la même façon, pour comparer les essais |\n| Seringue | Injecter ou prélever un liquide | Apporter le liquide nourricier au tissu sans le toucher |\n\n## La propreté avant tout\n\nTous les ouvrages insistent sur un point : un instrument doit être **propre avant même d'être touché**. Un outil sale porte la saleté jusque dans la plaie, et la plaie s'infecte. C'est exactement ce que la sensei Akari m'avait dit des membres arrachés, qui s'infectent là où une coupe propre cicatrise. Pour un tissu séparé du corps, qui n'a plus aucune défense, ce sera encore plus vrai.\n\n## Mes déductions\n\n- **Le matériel indispensable tient en peu de choses** : scalpel, pince à disséquer, pince fine, coupelle de verre, fiole, fil de soie, aiguilles courbes, porte-aiguille, microscope et lamelles.\n- **Le reste servira plus tard.** La scie à os, le garrot, la pince hémostatique ou la ligature concernent la chirurgie d'un membre entier. Ils ne servent pas au tissu d'expérimentation, mais ce sont les outils de mon objectif final, la greffe de membre.\n- **Certains instruments sont courants, d'autres rares.** Je ne sais pas encore ce que je pourrai réellement obtenir.\n\n## Questions restées ouvertes\n\n- Où et comment me procurer les instruments les plus rares ?\n- Le laboratoire du domaine scientifique en possède-t-il déjà une partie ?\n\n## Suite de l'étude\n\nJe sais maintenant avec quoi travailler. Il me reste à comprendre comment un tissu **vit et grandit hors du corps**.\n",
+   "cree": "2026-11-30T18:00:00.000Z",
+   "modifie": "2026-11-30T18:00:00.000Z"
+  },
+  {
+   "id": "recherches/2026-11-26-cours-le-membre-perdu-avec-la-sensei-akari-fugasaki",
+   "rubrique": "recherches",
+   "titre": "Cours : le membre perdu, avec la sensei Akari Fugasaki",
+   "date": "2026-11-26",
+   "auteur": "Arumi Tenzo",
+   "type": "Cours",
+   "statut": "",
+   "tags": [
+    "cours",
+    "membre",
+    "chakra",
+    "sang",
+    "amputation",
+    "conservation"
+   ],
+   "contenu": "## Objet de l'étude\n\nComprendre ce qui arrive au corps lorsqu'il perd un bras : ce que devient le chakra du membre, comment réagissent les vaisseaux, comment conserver un membre séparé et comment le couper proprement. Ces questions touchent directement mon projet d'initié, *le tissu d'expérimentation* : faire grandir un tissu, puis savoir le couper et le recoudre. Elles touchent aussi l'objectif final de ma voie, la greffe de membre.\n\n## Contexte\n\nJeudi 26 novembre, au domaine scientifique. J'ai profité de la présence de la sensei Akari Fugasaki pour l'interroger sur un sujet précis : le bras sectionné. Ses réponses tiennent en quatre points, que je reprends ici dans l'ordre où nous les avons abordés.\n\n## Ce que m'a appris la sensei\n\n### 1. Le chakra du membre perdu\n\nD'après ses recherches, le chakra qui alimentait le membre ne disparaît pas avec lui. Il se retrouve en surplus et se disperse dans le reste du corps. S'il circule bien, il se répartit sans dommage. S'il circule mal, il s'accumule et provoque des tensions et des douleurs.\n\n> ⚠ La sensei présente elle-même cette idée comme une hypothèse **encore non prouvée**. Je la consigne comme telle : à ne pas citer comme un fait établi.\n\n### 2. Les vaisseaux dépendent de la coupe\n\n| Type de séparation | Effet sur les vaisseaux | Suite probable |\n|---|---|---|\n| Arrachement | Vaisseaux déchirés, coupe irrégulière | Risque de nécrose et d'infection |\n| Amputation faite par un médecin | Coupe nette et maîtrisée | Cicatrisation propre |\n\n### 3. Conserver un membre séparé\n\nDeux conditions : un **lieu sain** et le **froid**. La sensei a cité en exemple la glace du Pays du Fer.\n\n### 4. Couper un membre\n\n- Ce geste revient à un **chirurgien**, jamais à quelqu'un qui improvise.\n- On coupe **toujours la circulation du sang avant la lame**.\n\n## Mes recherches du soir\n\nSitôt la discussion terminée, je suis allé à la bibliothèque. J'y ai passé la soirée sur des ouvrages consacrés à la circulation sanguine, pour mettre des images sur ce que la sensei venait de m'expliquer. J'en ai tiré un croquis du bras, de ses artères et de ses veines, avec le garrot placé au-dessus de la coupe.\n\n![Mon croquis : le bras, l'artère, la veine et le garrot](https://raw.githubusercontent.com/lulul13/arumi-tenzo-casier/main/images/2026-11-26-planche-bras.jpg)\n\n## Mes déductions\n\n- **Un membre, c'est de la chair, du sang et du chakra.** Le séparer du corps pose trois problèmes à la fois : la plaie, la circulation du sang et le chakra qui n'a plus où aller.\n- **La qualité de la coupe décide de la suite.** Une coupe nette, faite par un médecin, laisse des bords propres. Si je dois un jour recoudre un tissu, c'est sur ce genre de bords qu'il faudra travailler.\n- **Le froid achète du temps.** Un membre ne peut pas attendre indéfiniment hors du corps ; le froid et la propreté semblent être les deux seuls moyens de le préserver.\n- **L'ordre des gestes compte.** Arrêter le sang d'abord, couper ensuite : c'est la première règle de sécurité que je retiens pour toute intervention.\n\n## Questions restées ouvertes\n\n- Si le chakra du membre perdu se disperse, peut-il être guidé ou réorienté plutôt que de s'accumuler ?\n- Combien de temps un membre conservé au froid reste-t-il utilisable ?\n\n## Suite de l'étude\n\nComprendre le corps ne suffit pas : il me faut maintenant savoir **avec quoi** travailler. Prochaine étape : recenser le matériel médical existant.\n",
+   "cree": "2026-11-26T18:00:00.000Z",
+   "modifie": "2026-11-26T18:00:00.000Z"
+  },
+  {
+   "id": "recherches/2026-11-20-cours-des-cellules-a-l-organisme-avec-gamon-sensei",
+   "rubrique": "recherches",
+   "titre": "Cours : Des cellules à l'organisme, avec Gamon-sensei",
+   "date": "2026-11-20",
+   "auteur": "Arumi Tenzo",
+   "type": "Cours",
+   "statut": "",
+   "tags": [
+    "cours",
+    "cellules",
+    "tissus",
+    "microscope",
+    "écaille"
+   ],
+   "contenu": "## Le cours\n\nCours donné par Gamon-sensei dans le laboratoire de la section scientifique, le soir du 20. Nous étions deux élèves : DanDan Daisun et moi.\n\n## Ce qui a été présenté\n\n- **Les cellules** : le corps est fait de petites unités, chacune avec un rôle (muscle, nerf, peau, sang). Une cellule a une enveloppe, un intérieur et un noyau qui garde ses informations.\n- **Les tissus** : les cellules semblables forment quatre grands tissus. Le tissu de protection (la peau), le tissu musculaire (le mouvement), le tissu nerveux (les ordres) et le tissu de soutien, qui relie le tout.\n- **L'organisation du corps** : cellule, puis tissu, organe, système et enfin l'organisme entier. Les organes dépendent les uns des autres.\n- **Le microscope** : partir d'un faible grossissement pour trouver l'échantillon, puis aller vers le détail. Le but n'est pas de regarder, mais de comprendre ce qu'on voit.\n\n- **La pratique** : observation d'un petit morceau de peau de Gamon-sensei, puis d'une écaille de serpent apportée par DanDan.\n\n- **Le filtre fluorescent** : il permet de mieux voir ce qui se passe au niveau du chakra.\n\n## Mes observations\n\nSur la peau, j'ai pu distinguer les cellules et leurs noyaux. Gamon-sensei a jugé mon travail très bon.\nLa mise au point demande beaucoup de délicatesse : en allant trop vite, je devais tout reprendre. Le dernier grossissement s'est fait à deux, l'un sur la hauteur et l'autre sur la netteté, et il a fallu plusieurs essais pour se coordonner.\nL'écaille n'a pas une structure normale : les noyaux de ses cellules n'ont pas la taille de ceux d'une écaille ordinaire.\n\n## Mes déductions\n\nTout dans le corps est lié, de la cellule jusqu'à l'organisme. Un membre n'est donc pas qu'un ensemble d'os et de muscles : c'est un assemblage de tissus vivants qui doivent tous rester en vie et travailler ensemble.\nD'après DanDan, l'écaille vient d'un serpent lié à un ermite. Gamon-sensei pense connaître son maître : une personne qui vivrait dans un corps qui n'est pas le sien, et qui n'arriverait plus à y retenir sa force. Un corps étranger finirait donc par s'épuiser ou ne pas tenir.\nC'est un point important pour mes propres recherches : faire vivre une partie du corps dans un autre corps n'est peut-être pas aussi simple que de la rattacher.\n",
+   "cree": "2026-11-20T18:00:00.000Z",
+   "modifie": "2026-11-20T18:00:00.000Z"
+  },
+  {
+   "id": "recherches/2026-11-19-lecture-traite-des-os-et-des-muscles",
+   "rubrique": "recherches",
+   "titre": "Lecture : Traité des os et des muscles",
+   "date": "2026-11-19",
+   "auteur": "Arumi Tenzo",
+   "type": "Lecture",
+   "statut": "",
+   "tags": [
+    "lecture",
+    "anatomie",
+    "os",
+    "muscles"
+   ],
+   "contenu": "## Le livre\n\n*Traité des os et des muscles du corps humain*, ouvrage de la bibliothèque de la section, écrit par un ancien ninja médecin du village. Il contient surtout des planches dessinées.\n\n## Ce que dit le livre\n\n- Le corps adulte compte un peu plus de deux cents os. Ils forment la charpente du corps et protègent les organes.\n- Les os se rejoignent aux articulations. Certaines bougent beaucoup, comme l'épaule ou le genou, d'autres presque pas, comme celles du crâne.\n- Les muscles sont accrochés aux os par des tendons. Un muscle ne fait que tirer : pour plier puis tendre un membre, il en faut deux qui travaillent l'un contre l'autre.\n\n## Mes observations\n\nSur les planches, les zones où les os sont peu couverts (genoux, chevilles, poignets, nuque) sont aussi celles que l'auteur dit les plus souvent blessées.\n\n## Mes déductions\n\nChaque mouvement dépend à la fois d'un os, d'une articulation et d'au moins deux muscles. Un membre n'est donc pas une seule pièce mais un ensemble de parties qui doivent toutes fonctionner ensemble.\n",
+   "cree": "2026-11-19T18:00:00.000Z",
+   "modifie": "2026-11-19T18:00:00.000Z"
+  },
+  {
+   "id": "recherches/2026-11-19-lecture-le-sang-et-ses-chemins",
+   "rubrique": "recherches",
+   "titre": "Lecture : Le sang et ses chemins",
+   "date": "2026-11-19",
+   "auteur": "Arumi Tenzo",
+   "type": "Lecture",
+   "statut": "",
+   "tags": [
+    "lecture",
+    "sang",
+    "cœur",
+    "circulation"
+   ],
+   "contenu": "## Le livre\n\n*Le sang et ses chemins*, ancien rouleau recopié en livre, rangé dans la partie médicale de la bibliothèque.\n\n## Ce que dit le livre\n\n- Le cœur est un muscle qui bat sans arrêt pour pousser le sang dans tout le corps.\n- Le sang part du cœur par les artères et y revient par les veines. Celui des artères est rouge vif, celui des veines plus sombre.\n- Un adulte possède environ cinq litres de sang.\n- Le sang apporte à chaque partie du corps ce dont elle a besoin pour vivre.\n\n## Mes observations\n\nL'auteur explique qu'une partie du corps privée de sang trop longtemps devient froide, change de couleur, puis meurt.\n\n## Mes déductions\n\nLe sang est ce qui garde chaque partie du corps en vie. Une partie séparée du corps n'a plus de sang qui circule : elle ne peut donc pas rester vivante longtemps. La question du temps semble essentielle.\n",
+   "cree": "2026-11-19T18:00:00.000Z",
+   "modifie": "2026-11-19T18:00:00.000Z"
+  },
+  {
+   "id": "recherches/2026-11-19-lecture-le-reseau-de-chakra-et-les-points-tenketsu",
+   "rubrique": "recherches",
+   "titre": "Lecture : Le réseau de chakra et les points tenketsu",
+   "date": "2026-11-19",
+   "auteur": "Arumi Tenzo",
+   "type": "Lecture",
+   "statut": "",
+   "tags": [
+    "lecture",
+    "chakra",
+    "tenketsu"
+   ],
+   "contenu": "## Le livre\n\n*Du réseau de chakra dans le corps*, livre d'étude utilisé pour former les ninjas médecins.\n\n## Ce que dit le livre\n\n- Le chakra circule dans le corps par un réseau qui suit à peu près le chemin des vaisseaux sanguins.\n- Ce réseau compte 361 points tenketsu, par lesquels le chakra peut entrer et sortir.\n- Si un point est bloqué, le chakra ne passe plus dans cette zone.\n- Le réseau est invisible à l'œil nu. Seules certaines techniques ou pupilles particulières permettent de le voir.\n\n## Mes observations\n\nLe livre compare le réseau de chakra à un deuxième système sanguin, qui suit les mêmes routes que le premier.\n\n## Mes déductions\n\nSi le chakra suit le chemin du sang, alors chaque membre possède sa propre part du réseau. Un membre coupé perd aussi son lien avec le chakra du reste du corps. Il ne suffirait sans doute pas de réunir la chair : il faudrait aussi que le chakra puisse circuler à nouveau.\n",
+   "cree": "2026-11-19T18:00:00.000Z",
+   "modifie": "2026-11-19T18:00:00.000Z"
+  },
+  {
+   "id": "recherches/2026-11-19-lecture-les-organes-de-la-poitrine-et-du-ventre",
+   "rubrique": "recherches",
+   "titre": "Lecture : Les organes de la poitrine et du ventre",
+   "date": "2026-11-19",
+   "auteur": "Arumi Tenzo",
+   "type": "Lecture",
+   "statut": "",
+   "tags": [
+    "lecture",
+    "anatomie",
+    "organes"
+   ],
+   "contenu": "## Le livre\n\n*Planches des organes*, grand livre illustré de la bibliothèque, surtout composé de dessins annotés.\n\n## Ce que dit le livre\n\n- **Poumons** : ils font entrer l'air et sont protégés par les côtes.\n- **Estomac** : il reçoit la nourriture et commence à la défaire.\n- **Foie** : gros organe à droite sous les côtes, qui nettoie le sang.\n- **Reins** : deux organes dans le bas du dos, qui filtrent le sang.\n\n## Mes observations\n\nTous ces organes travaillent sur le sang d'une manière ou d'une autre. Le livre les présente comme les « ateliers » du corps.\n\n## Mes déductions\n\nLe sang qui arrive dans un bras ou une jambe a d'abord été préparé par ces organes. Un membre dépend donc du reste du corps pour vivre, même s'il paraît indépendant.\n",
+   "cree": "2026-11-19T18:00:00.000Z",
+   "modifie": "2026-11-19T18:00:00.000Z"
+  },
+  {
+   "id": "recherches/2026-11-19-lecture-etude-du-bras-et-de-la-main",
+   "rubrique": "recherches",
+   "titre": "Lecture : Étude du bras et de la main",
+   "date": "2026-11-19",
+   "auteur": "Arumi Tenzo",
+   "type": "Lecture",
+   "statut": "",
+   "tags": [
+    "lecture",
+    "anatomie",
+    "bras",
+    "main",
+    "greffe"
+   ],
+   "contenu": "## Le livre\n\n*Planches des membres supérieurs*, livre d'anatomie de la bibliothèque, avec des dessins du bras vu de face, de dos et en coupe.\n\n## Ce que dit le livre\n\n- Le bras compte un grand os en haut, puis deux os côte à côte dans l'avant-bras, qui permettent de tourner la main.\n- La main est faite de très nombreux petits os, ce qui la rend précise mais fragile.\n- Les muscles qui font bouger les doigts se trouvent en grande partie dans l'avant-bras. Ils tirent sur les doigts par de longs tendons.\n- De gros vaisseaux et plusieurs nerfs descendent tout le long du bras jusqu'au bout des doigts.\n\n## Mes observations\n\nSur la planche en coupe, on voit qu'à un même endroit passent ensemble l'os, les muscles, les vaisseaux et les nerfs. Tout est très serré.\nLe livre précise aussi que les mains concentrent beaucoup de points tenketsu, ce qui explique leur rôle dans la composition des signes.\n\n## Mes déductions\n\nPour rattacher un bras, il faudrait relier en même temps l'os, chaque muscle, les vaisseaux, les nerfs et le réseau de chakra. Un oubli rendrait le bras inutile, même s'il restait en place.\nLa main paraît la partie la plus difficile : beaucoup de petites pièces et beaucoup de chakra. Pour un ninja, un bras greffé qui ne permet plus de composer les signes ne servirait qu'à moitié.\n",
+   "cree": "2026-11-19T18:00:00.000Z",
+   "modifie": "2026-11-19T18:00:00.000Z"
+  },
+  {
+   "id": "recherches/2026-11-19-lecture-etude-de-la-jambe-et-du-pied",
+   "rubrique": "recherches",
+   "titre": "Lecture : Étude de la jambe et du pied",
+   "date": "2026-11-19",
+   "auteur": "Arumi Tenzo",
+   "type": "Lecture",
+   "statut": "",
+   "tags": [
+    "lecture",
+    "anatomie",
+    "jambe",
+    "pied",
+    "greffe"
+   ],
+   "contenu": "## Le livre\n\n*Planches des membres inférieurs*, deuxième tome du même ouvrage que celui sur le bras.\n\n## Ce que dit le livre\n\n- La cuisse contient l'os le plus long et le plus solide du corps. Sous le genou, comme pour l'avant-bras, il y a deux os côte à côte.\n- Les muscles de la jambe sont les plus gros du corps : ils portent tout le poids et permettent de courir et de sauter.\n- Un très gros vaisseau passe dans la cuisse. Le livre le décrit comme l'un des plus importants du corps.\n- Le pied, comme la main, est fait de nombreux petits os.\n\n## Mes observations\n\nLa jambe et le bras se ressemblent beaucoup dans leur forme (un os en haut, deux os en bas, beaucoup de petits os au bout), mais la jambe est bâtie pour la force plus que pour la précision.\nLe livre rappelle que les ninjas envoient leur chakra sous la plante des pieds pour marcher sur les murs ou sur l'eau.\n\n## Mes déductions\n\nUne jambe greffée devrait supporter le poids du corps. La taille et la force du membre devraient donc être proches de l'ancien, sinon le corps serait déséquilibré.\nLe très gros vaisseau de la cuisse laisse penser qu'une jambe a besoin de beaucoup de sang : le temps sans circulation serait encore plus critique que pour un bras.\nLe chakra des pieds montre qu'ici aussi, le réseau de chakra devrait être reconnecté pour que le membre serve vraiment à un ninja.\n",
+   "cree": "2026-11-19T18:00:00.000Z",
+   "modifie": "2026-11-19T18:00:00.000Z"
+  },
+  {
+   "id": "recherches/2026-11-19-lecture-le-cerveau-et-les-nerfs",
+   "rubrique": "recherches",
+   "titre": "Lecture : Le cerveau et les nerfs",
+   "date": "2026-11-19",
+   "auteur": "Arumi Tenzo",
+   "type": "Lecture",
+   "statut": "",
+   "tags": [
+    "lecture",
+    "anatomie",
+    "cerveau",
+    "nerfs"
+   ],
+   "contenu": "## Le livre\n\n*Le cerveau, maître du corps*, livre court et assez ancien. Beaucoup de passages restent vagues : l'auteur reconnaît lui-même qu'on connaît encore mal cette partie du corps.\n\n## Ce que dit le livre\n\n- Le cerveau commande le corps. Il est relié au reste par la colonne, puis par des fils appelés nerfs.\n- Les nerfs portent les ordres du cerveau aux muscles, et ramènent ce que le corps ressent.\n- Quand un nerf est coupé, la partie du corps qu'il touche ne bouge plus ou ne sent plus rien.\n\n## Mes observations\n\nLe livre ne dit presque rien sur la façon dont un nerf pourrait se réparer. L'auteur pense que c'est possible pour de petites coupures, sans en être sûr.\n\n## Mes déductions\n\nPour un membre greffé, les nerfs semblent être le point le plus incertain. Le sang et la chair peuvent peut-être se rejoindre, mais rien ne garantit que le cerveau puisse de nouveau commander le membre.\nIl faudra chercher d'autres textes sur ce sujet.\n",
+   "cree": "2026-11-19T18:00:00.000Z",
+   "modifie": "2026-11-19T18:00:00.000Z"
   }
  ],
  "corbeille": [],
- "maj": "2026-11-23T00:00:00.000Z"
+ "maj": "2026-12-12T15:30:00.000Z"
 }
