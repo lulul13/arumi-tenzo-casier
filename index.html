@@ -1785,7 +1785,7 @@ body:has(.modal-fond) #scene, body:has(.modal-fond) #scene * { animation-play-st
     var t = document.createElement('div');
     t.className = 'toast'; t.setAttribute('role', 'status'); t.textContent = msg;
     document.body.appendChild(t);
-    setTimeout(function () { t.remove(); }, 2600);
+    setTimeout(function () { t.remove(); }, Math.max(2600, String(msg).length * 70));
   }
   function rendreMD(md) {
     var html = window.marked ? window.marked.parse(md || '', { gfm: true, breaks: true }) : esc(md).replace(/\n/g, '<br>');
