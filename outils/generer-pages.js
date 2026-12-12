@@ -24,7 +24,7 @@ const texte = md => String(md || '')
   .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/^>\s?/gm, '').replace(/^#+\s*/gm, '')
   .replace(/^\s*[-*+]\s+\[[ xX]\]\s*/gm, '').replace(/^\s*([-*+]|\d+\.)\s+/gm, '').replace(/[*_`~|]/g, '').replace(/^-{3,}$/gm, '').replace(/\s+/g, ' ').trim();
 const resume = (t, n) => t.length > n ? t.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : t;
-const COULEURS = { rapports: '#e8751a', decouvertes: '#2f7fe0', remarques: '#2e8b57' };
+const COULEURS = { rapports: '#e8751a', decouvertes: '#2f7fe0', remarques: '#2e8b57', recherches: '#8a5cf6', lectures: '#f2761b' };
 const SUIVIS = { transmis: ['Transmis', 'à'], examen: ["En cours d'examen", 'par'], valide: ['Validé', 'par'], 'a-revoir': ['À revoir', 'par'] };
 const suiviTexte = e => { const s = SUIVIS[e.suivi]; return s ? s[0] + (e.suiviPar ? ' ' + s[1] + ' ' + e.suiviPar : '') : ''; };
 

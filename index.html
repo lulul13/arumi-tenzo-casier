@@ -255,6 +255,8 @@
   --r-decouvertes: #2786ff;
   --r-remarques: #2f8f4e;
   --r-autre: #8a5cf6;
+  --r-recherches: #8a5cf6;
+  --r-lectures: #f2761b;
   --focus: #2786ff;
   --aff-feuilles: block;
   --aff-chakra: none;
@@ -283,6 +285,8 @@
   --r-decouvertes: #56a8ff;
   --r-remarques: #4cc272;
   --r-autre: #a98bff;
+  --r-recherches: #a98bff;
+  --r-lectures: #ff8a2e;
   --aff-feuilles: none;
   --aff-chakra: block;
   color-scheme: dark;
@@ -310,6 +314,8 @@
     --r-decouvertes: #56a8ff;
     --r-remarques: #4cc272;
     --r-autre: #a98bff;
+    --r-recherches: #a98bff;
+    --r-lectures: #ff8a2e;
     --aff-feuilles: none;
     --aff-chakra: block;
     color-scheme: dark;
@@ -1155,10 +1161,10 @@ body { background: #eceef2; }
   background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, .7), transparent 40%), var(--c);
   box-shadow: 0 3px 4px rgba(0, 0, 0, .35), inset 0 -2px 3px rgba(0, 0, 0, .3);
 }
-.tableau .fiche[style*="r-rapports"] { background: #fffef9 repeating-linear-gradient(180deg, transparent 0 27px, rgba(70, 120, 200, .16) 27px 28px); background-position: 0 14px; }
+.tableau .fiche[style*="r-rapports"], .tableau .fiche[style*="r-lectures"] { background: #fffef9 repeating-linear-gradient(180deg, transparent 0 27px, rgba(70, 120, 200, .16) 27px 28px); background-position: 0 14px; }
 .tableau .fiche[style*="r-decouvertes"] { background: linear-gradient(180deg, #d9ecff, #c7e2ff); }
 .tableau .fiche[style*="r-remarques"] { background: linear-gradient(180deg, #ddf5d0, #c9edb9); }
-.tableau .fiche[style*="r-autre"] { background: linear-gradient(180deg, #f1e3ff, #e6d2ff); }
+.tableau .fiche[style*="r-autre"], .tableau .fiche[style*="r-recherches"] { background: linear-gradient(180deg, #f1e3ff, #e6d2ff); }
 .tableau .fiche-haut .pastille-ic { background: rgba(255, 255, 255, .7); }
 .tableau .fiche-haut .rub { font-family: var(--marqueur); font-weight: 400; font-size: .85rem; letter-spacing: .04em; }
 .tableau .fiche-haut .date { font-family: var(--main); font-size: .95rem; color: #5a6070; }
@@ -1809,6 +1815,8 @@ body:has(.modal-fond) #scene, body:has(.modal-fond) #scene * { animation-play-st
   var ICONES_SVG = {
     rapports: '<path d="M8 3h10a3 3 0 0 1 3 3v1h-4"/><path d="M17 7v11a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3v-1h11v1a3 3 0 0 0 3 3"/><path d="M8 3a3 3 0 0 0-3 3v11"/><path d="M9 9h5M9 13h5"/>',
     decouvertes: '<path d="M9 3h6"/><path d="M10 3v6.5L4.6 18.4A1.8 1.8 0 0 0 6.1 21h11.8a1.8 1.8 0 0 0 1.5-2.6L14 9.5V3"/><path d="M7.5 15h9"/>',
+    recherches: '<path d="M9 3h6"/><path d="M10 3v6.5L4.6 18.4A1.8 1.8 0 0 0 6.1 21h11.8a1.8 1.8 0 0 0 1.5-2.6L14 9.5V3"/><path d="M7.5 15h9"/>',
+    lectures: '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M8 8h8"/>',
     remarques: '<path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>',
     autre: '<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',
     tout: '<path d="M12 3c6 4 8 10 5 15-1.4 2.2-3.2 3-5 3s-3.6-.8-5-3C4 13 6 7 12 3z"/><path d="M12 8v13"/>',
@@ -1920,7 +1928,7 @@ body:has(.modal-fond) #scene, body:has(.modal-fond) #scene * { animation-play-st
     return { id: id, label: id, singulier: id };
   }
   function couleur(id) {
-    return { rapports: 'var(--r-rapports)', decouvertes: 'var(--r-decouvertes)', remarques: 'var(--r-remarques)' }[id] || 'var(--r-autre)';
+    return { rapports: 'var(--r-rapports)', decouvertes: 'var(--r-decouvertes)', remarques: 'var(--r-remarques)', recherches: 'var(--r-recherches)', lectures: 'var(--r-lectures)' }[id] || 'var(--r-autre)';
   }
   function preparer() {
     DATA.entrees.forEach(function (e) {
