@@ -21,6 +21,49 @@
  ],
  "entrees": [
   {
+   "id": "recherches/2026-12-28-compte-rendu-final-la-regeneration-d-un-tissu-separe-du-corps",
+   "rubrique": "recherches",
+   "titre": "Compte rendu final : la régénération d'un tissu séparé du corps",
+   "date": "2026-12-28",
+   "auteur": "Arumi Tenzo",
+   "type": "Expérience",
+   "statut": "",
+   "tags": [
+    "expérience",
+    "régénération",
+    "lézard",
+    "culture",
+    "chakra",
+    "doses",
+    "greffe"
+   ],
+   "contenu": "## La question\n\nQue devient un tissu séparé du corps quand on l'aide à se réparer ? Mes livres s'arrêtaient là. J'ai cherché la réponse sur une culture de queue de lézard, d'abord devant Gamon-sensei le 26 décembre, puis seul dans la nuit du 27 au 28, pour vérifier ce que j'avais vu.\n\n## Ce que j'avais vu le 26 décembre\n\n- **Sans aide :** vaisseaux et nerfs peinent à se relier.\n- **Liquide nourrissant :** une seule goutte aide les cellules. Au-delà, elles prolifèrent sans contrôle.\n- **Chakra :** à dose plus forte, vaisseaux et nerfs semblent plus rapides, les cellules plus lentes.\n\nCe n'étaient pas encore des certitudes : je n'avais ni mesuré mes doses de chakra, ni répété mes essais.\n\n## Protocole de confirmation\n\n1. Tous les fragments viennent de la **même culture**.\n2. Pour les doses, l'échantillon est comparé à un **témoin** sans chakra.\n3. Pour les hypothèses, deux fragments portent la même entaille et **une seule chose change** entre eux.\n4. La dose de chakra se mesure à sa **durée**.\n5. Si l'échantillon réagit mal ou mute, il est jeté et je recommence avec un nouveau.\n\n## Résultats\n\n### Les doses de chakra, dans l'ordre des essais\n\n| Dose | Durée | Ce que j'ai observé | Bilan |\n|---|---|---|---|\n| Moyenne | Environ 2 s | L'échantillon réagit mal | Jeté |\n| **Faible** | Moins de 1 s | Régénération nettement meilleure que sur le témoin | **Réussite** |\n| Plus forte | 5 s | Vaisseaux, nerfs et cellules poussent presque comme sur le témoin | Différence légère, incertaine |\n| Faible | Non notée | L'échantillon mute, la dose s'est mal incorporée | Jeté |\n| **Faible** | Moins de 1 s | Même résultat que le premier essai, à quelques détails près | **Réussite** |\n\n**Dose retenue :** la faible dose, moins d'une seconde. La même dose, refaite sur un nouveau fragment, a redonné le premier résultat : c'est donc sa mauvaise incorporation qui a causé la mutation, pas la dose elle-même.\n\n**Le résultat du 26 décembre se répète-t-il ?** Oui pour l'essentiel : le chakra aide ce tissu. En revanche, à dose plus forte, l'avance des vaisseaux et des nerfs ne s'est pas répétée. Je ne la retiens donc pas.\n\n### Hypothèse 1 : la division des cellules explique la repousse\n\nJ'ai gardé les deux échantillons réussis, je les ai entaillés de nouveau, puis j'ai placé l'un au froid et l'autre sous une forte chaleur.\n\n**Observé :** l'entaille s'est largement mieux refermée au froid.\n\n**Réponse : non, elle ne suffit pas.** Le froid ralentit un tissu, et c'est pourtant là que l'entaille s'est le mieux refermée. Gamon-sensei le pensait déjà. La température compte aussi : une forte chaleur ne convient pas à ce tissu.\n\n### Hypothèse 2 : le chakra aide les cellules à puiser leurs nutriments\n\nJ'ai déposé une goutte sur deux fragments, et ajouté une faible dose de chakra sur un seul.\n\n**Observé :** le fragment sans chakra donne le meilleur résultat.\n\n**Réponse : non.** Ajouter du chakra à la goutte n'apporte rien. Chaque aide s'emploie seule.\n\n## Observé et supposé\n\n**Observé :**\n\n- Une seule goutte de liquide nourrissant suffit. Au-delà, l'effet s'inverse.\n- Une faible dose de chakra améliore nettement la régénération. En donner plus n'aide pas davantage.\n- Une dose mal incorporée fait muter le tissu.\n- La goutte et le chakra ne se cumulent pas.\n- L'entaille se referme mieux au froid que sous une forte chaleur.\n\n**Supposé :**\n\n- Un autre tissu que celui du lézard réagirait de la même façon.\n\n## Limites\n\n- **Peu d'essais.** Seule la faible dose a été répétée.\n- **Une seule culture, un seul animal.** Mes réponses valent pour ce tissu.\n- **Dans le test du froid**, les deux fragments avaient déjà reçu une faible dose de chakra.\n\n## Le chemin jusqu'à la greffe de membres\n\n1. **Acquis :** garder un tissu vivant hors du corps, et l'aider à se réparer.\n2. **À travailler :** la précision, pour doser sans provoquer de mutation, couper et recoudre.\n3. **À apprendre :** raccorder os, tendons, vaisseaux, nerfs et peau, d'abord sur la patte d'un petit animal déjà mort.\n4. **Très loin encore :** soigner une personne, et jamais sans la médicale.\n\n## Conclusion\n\nUn tissu séparé du corps peut être aidé, à condition de lui donner **peu, et une seule chose à la fois**. Une goutte suffit. Une faible dose de chakra aide aussi, à condition d'être bien incorporée : sur trois essais, un échantillon a muté. Cette précision, je dois encore l'acquérir avant de l'employer sur un être vivant.\n\nAccélérer ne suffit pas. Il faut que la régénération reste contrôlée et stable.\n\nJe remercie Gamon-sensei, qui a encadré les premiers essais, et Sensei Dan Dan, qui m'avait orienté vers les lézards.\n",
+   "cree": "2026-12-28T18:00:00.000Z",
+   "modifie": "2026-12-28T18:00:00.000Z",
+   "suivi": "rien"
+  },
+  {
+   "id": "recherches/2026-12-17-experience-du-prelevement-a-la-premiere-culture",
+   "rubrique": "recherches",
+   "titre": "Expérience : du prélèvement à la première culture",
+   "date": "2026-12-17",
+   "auteur": "Arumi Tenzo",
+   "type": "Expérience",
+   "statut": "",
+   "tags": [
+    "expérience",
+    "prélèvement",
+    "culture",
+    "lézard",
+    "tissus",
+    "régénération"
+   ],
+   "contenu": "## Objet de l'étude\n\nObtenir un **tissu vivant hors du corps**, sur lequel je pourrai ensuite travailler. Ce document réunit la deuxième et la troisième étape de mon projet, le prélèvement et la culture.\n\n## Le sujet d'étude\n\nIl me manquait un reptile, déjà mort, comme le voulait la règle de Sensei Dan Dan. Le 11 décembre, au pays de la Sécheresse, je l'ai trouvé au Trou : un premier lézard mort près de l'entrée de la grotte, puis un second sur les hauteurs.\n\n![L'entrée du Trou, où j'ai trouvé le premier lézard](https://raw.githubusercontent.com/lulul13/arumi-tenzo-casier/main/images/2026-12-11-le-trou.jpg)\n\n## Le prélèvement\n\nLe lendemain, au laboratoire, j'ai examiné les deux spécimens. J'ai regardé la queue en premier, puisque c'est par elle que le lézard repousse.\n\n| Fragment | Origine | Pourquoi ce choix |\n|---|---|---|\n| Queue 1 | Premier lézard | En très bon état |\n| Peau 1 | Premier lézard, près d'une patte | La peau se renouvelle facilement |\n| Queue 2 | Second lézard, moins frais | Échantillon de secours |\n\nChaque morceau est resté **petit**, pour que la nourriture l'atteigne jusqu'au centre. Les trois coupelles ont été gardées propres, nourries et au chaud, **sans chakra** : je voulais d'abord savoir si le tissu repoussait de lui-même.\n\n![Au laboratoire, le jour de la mise en culture](https://raw.githubusercontent.com/lulul13/arumi-tenzo-casier/main/images/2026-12-12-laboratoire.jpg)\n\n## Le suivi\n\nPendant plusieurs jours, j'ai noté trois choses pour chaque coupelle : la croissance, l'aspect et l'odeur. Au moindre signe d'échec, la culture était jetée.\n\n| Coupelle | Croissance | Aspect | Odeur | Décision au 17 décembre |\n|---|---|---|---|---|\n| Queue 2 | Nulle | Moisi, commence à noircir | Altérée | Jetée |\n| Peau 1 | Stagnante, puis arrêtée | Sans moisissure | Neutre | Jetée |\n| **Queue 1** | **Très bonne, s'étend sur les bords** | **Sain** | **Neutre** | **Conservée** |\n\n## Mes déductions\n\n- **Un tissu séparé du corps peut grandir seul.** La queue du premier lézard s'est étendue par ses bords, comme le livre le décrivait.\n- **La fraîcheur semble compter.** Le fragment pris sur le corps le moins frais est celui qui a moisi.\n- **La peau n'était pas le meilleur choix.** Le 8 décembre, je pensais commencer par elle, car c'est le tissu qui se renouvelle le plus facilement. C'est pourtant la queue qui a réussi.\n\n## Limites\n\nUne seule culture sur trois a survécu, et chaque fragment n'a été essayé qu'une fois. Ces déductions restent donc à confirmer sur d'autres prélèvements.\n\n## Suite de l'étude\n\n- [x] Trouver un petit reptile, déjà mort\n- [x] Obtenir un tissu qui grandit hors du corps\n- [ ] Observer ce que le chakra fait à ce tissu, sous l'œil d'un sensei\n",
+   "cree": "2026-12-17T18:00:00.000Z",
+   "modifie": "2026-12-17T18:00:00.000Z",
+   "suivi": "rien"
+  },
+  {
    "id": "recherches/2026-12-08-recherche-meridiens-tenketsu-et-regeneration-des-tissus",
    "rubrique": "recherches",
    "titre": "Recherche : méridiens, tenketsu et régénération des tissus",
@@ -264,5 +307,5 @@
   }
  ],
  "corbeille": [],
- "maj": "2026-12-12T16:38:33.166Z"
+ "maj": "2026-12-29T02:45:00.000Z"
 }
