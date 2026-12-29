@@ -21,6 +21,28 @@
  ],
  "entrees": [
   {
+   "id": "recherches/2026-12-29-projet-d-adepte-le-raccord-etude-animale",
+   "rubrique": "recherches",
+   "titre": "Projet d'adepte : le raccord, étude animale",
+   "date": "2026-12-29",
+   "auteur": "Arumi Tenzo",
+   "type": "Projet",
+   "statut": "",
+   "tags": [
+    "projet",
+    "raccord",
+    "suture",
+    "greffe",
+    "prothésie",
+    "étapes",
+    "sûreté"
+   ],
+   "contenu": "## Présentation\n\nVoici mon projet d'adepte : **le raccord, étude animale**. Je vais m'exercer sur la patte d'un petit animal mort, pour apprendre la précision et maîtriser les gestes.\n\n![Mon projet d'adepte : le raccord, étude animale](https://raw.githubusercontent.com/lulul13/arumi-tenzo-casier/main/images/2026-12-29-projet-diapo-1.jpg)\n\n## Les objectifs\n\nAprès avoir étudié comment un tissu se répare, apprendre à relier ce qui a été séparé.\n\n1. **La précision** : couper net et recoudre finement, sous la loupe.\n2. **Les liaisons** : comprendre comment relier os, tendons, vaisseaux et nerf.\n3. **La conservation** : garder une patte séparée en bon état jusqu'au raccord.\n4. **La solidité** : éprouver chaque raccord et comparer les essais entre eux.\n\n![Ce que je veux apprendre](https://raw.githubusercontent.com/lulul13/arumi-tenzo-casier/main/images/2026-12-29-projet-diapo-2.jpg)\n\n## Les étapes\n\n| Étape | Ce que je dois faire |\n|---|---|\n| 1. Le geste | M'entraîner à la suture fine sur du tissu mort |\n| 2. La carte | Disséquer une patte et dessiner tout ce qu'elle contient |\n| 3. La coupe | Séparer une patte d'un geste net, puis la garder au froid |\n| 4. Le raccord | Relier l'os, les tendons, les vaisseaux, le nerf, la peau |\n| 5. L'épreuve | Faire passer un liquide, plier les doigts, tirer sur la suture |\n\n![Le déroulé du projet](https://raw.githubusercontent.com/lulul13/arumi-tenzo-casier/main/images/2026-12-29-projet-diapo-3.jpg)\n\n## La prothésie, en parallèle\n\nEn parallèle de chaque étape, j'apprends les bases de la prothésie.\n\n1. **Le moignon et l'emboîture** : comment une prothèse se fixe au corps sans le blesser.\n2. **Les matériaux** : bois, cuir et métal, avec leur poids, leur solidité et leur entretien.\n3. **Les articulations** : un tendon pour plier, un autre pour étendre.\n4. **La commande** : comment transmettre un mouvement jusqu'aux doigts.\n\n![L'apprentissage en parallèle : la prothésie](https://raw.githubusercontent.com/lulul13/arumi-tenzo-casier/main/images/2026-12-29-projet-diapo-4.jpg)\n\n## Les points de sûreté\n\n> **Tout échec, nouvelle coupe.** On recommence avec une nouvelle patte. Les animaux sont déjà morts, et rien n'est testé sur une personne.\n\nCe qui indique un échec :\n\n- **Fuite** : le liquide coloré s'échappe ou ne passe pas.\n- **Rupture** : un point lâche ou déchire le tissu.\n- **Nécrose** : le tissu noircit, moisit ou sent mauvais.\n- **Décalage** : l'os est de travers ou les bords ne se touchent pas.\n\n![Les limites que je me fixe](https://raw.githubusercontent.com/lulul13/arumi-tenzo-casier/main/images/2026-12-29-projet-diapo-5.jpg)\n",
+   "cree": "2026-12-29T03:00:00.000Z",
+   "modifie": "2026-12-29T03:00:00.000Z",
+   "suivi": "rien"
+  },
+  {
    "id": "recherches/2026-12-28-compte-rendu-final-la-regeneration-d-un-tissu-separe-du-corps",
    "rubrique": "recherches",
    "titre": "Compte rendu final : la régénération d'un tissu séparé du corps",
