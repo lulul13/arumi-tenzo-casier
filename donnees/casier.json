@@ -187,6 +187,27 @@
    "suivi": "rien"
   },
   {
+   "id": "recherches/2026-11-29-projet-d-initie-le-tissu-d-experimentation",
+   "rubrique": "recherches",
+   "titre": "Projet d'initié : le tissu d'expérimentation",
+   "date": "2026-11-29",
+   "auteur": "Arumi Tenzo",
+   "type": "Projet",
+   "statut": "",
+   "tags": [
+    "projet",
+    "tissus",
+    "culture",
+    "régénération",
+    "étapes",
+    "sûreté"
+   ],
+   "contenu": "## Présentation\n\nVoici mon projet d'initié : **le tissu d'expérimentation**. Un premier projet pour apprendre les bases, puis rechercher et expérimenter sur un vrai tissu vivant.\n\n![Mon projet d'initié : le tissu d'expérimentation](https://raw.githubusercontent.com/lulul13/arumi-tenzo-casier/main/images/2026-11-29-projet-diapo-1.jpg)\n\n## Les objectifs\n\n1. **Comprendre les bases** : comment un tissu vit, se nourrit et se répare.\n2. **Expérimenter** : travailler sur un tissu animal, jamais sur une personne.\n3. **La régénération** : rechercher comment le tissu se reforme et ce qui l'aide.\n4. **Observer et mesurer** : suivre la croissance du tissu et comparer chaque essai.\n\n![Ce que je veux apprendre](https://raw.githubusercontent.com/lulul13/arumi-tenzo-casier/main/images/2026-11-29-projet-diapo-2.jpg)\n\n## Les étapes\n\n| Étape | Ce que je dois faire |\n|---|---|\n| 1. Le matériel | Me renseigner sur tout ce qu'il faut réunir |\n| 2. Le prélèvement | Obtenir un petit bout de tissu sur un animal |\n| 3. La culture | Me renseigner sur la façon de le garder en vie et de le faire grandir |\n| 4. Les tests | Commencer les expériences sur le tissu |\n\nEn parallèle de chaque étape, j'apprends les bases : cellules, tissus, croissance.\n\n![Le déroulé du projet](https://raw.githubusercontent.com/lulul13/arumi-tenzo-casier/main/images/2026-11-29-projet-diapo-3.jpg)\n\n## Les points de sûreté\n\n> **Tout dérapage, retour au départ.** On recommence l'expérience depuis le début.\n\nCe qui indique un échec :\n\n- **Bactéries** : la moindre trace de bactéries ou de moisissure.\n- **Nécrose** : le tissu noircit, sent mauvais ou se décompose.\n- **Arrêt** : le tissu ne se nourrit plus et ne grandit plus.\n- **Erreur** : matériel pas propre ou étape mal faite.\n\n![Les limites que je me fixe](https://raw.githubusercontent.com/lulul13/arumi-tenzo-casier/main/images/2026-11-29-projet-diapo-4.jpg)\n",
+   "cree": "2026-11-29T14:30:00.000Z",
+   "modifie": "2026-11-29T14:30:00.000Z",
+   "suivi": "rien"
+  },
+  {
    "id": "lectures/2026-11-28-lecture-etude-de-la-jambe-et-du-pied",
    "rubrique": "lectures",
    "titre": "Lecture : Étude de la jambe et du pied",
@@ -307,5 +328,5 @@
   }
  ],
  "corbeille": [],
- "maj": "2026-12-29T02:45:00.000Z"
+ "maj": "2026-12-29T03:00:00.000Z"
 }
